@@ -21,7 +21,7 @@ Click on the link to run your function.
 
 EXAMPLE 2 POST - TO BE INSERTED
 
-Accessing the function on localhost:5000 is great for development and can give you a simple web-based graphical interface for your programs. But you can also easily access the front-end from your phone or a browser on another computer.
+Accessing the function on localhost:5000 is great for development and gives you a simple web-based graphical interface for your programs. But you can also easily access the front-end from your phone or a browser on another computer.
 
 First, you need to find the local ip address of the computer running the autofront Flask server. This step varies from system to system. On Mac or Linux, try typing the following command in the terminal:
 
