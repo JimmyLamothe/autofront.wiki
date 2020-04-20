@@ -38,6 +38,28 @@ autofront.create_route(my_function, live=True)
 
 This will let you input your arguments in the browser.
 
+EXAMPLE 2 PRE - TO BE INSERTED
 
+Input them just as you would in regular python code, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
 
-Input them just as you would in regular python code, separated by commas. They will be interpreted as strings. If you need other basic types, see below. 
+EXAMPLE 2 FILLED - TO BE INSERTED
+
+The function will be run with the arguments you input at runtime. Here is an example of a possible output.
+
+EXAMPLE 3 FILLED - TO BE INSERTED
+
+## Mixed arguments
+
+You can also use a mix of fixed and live arguments by combining both methods. For example, if your function takes 4 arguments:
+
+```
+def my_mixed_function(arg1, arg2, kwarg1=None, kwarg2=None):
+    print('Here are my args')
+    return [arg1, arg2, kwarg1, kwarg2]
+```
+
+You can specify some at route creation and enter the others live:
+
+```
+autofront.create_route(my_mixed_function, arg1, kwarg1=True)
+```
