@@ -46,7 +46,7 @@ EXAMPLE 2 FILLED - TO BE INSERTED
 
 The function will be run with the arguments you input at runtime. Here is an example of a possible output.
 
-EXAMPLE 3 FILLED - TO BE INSERTED
+EXAMPLE 2 POST - TO BE INSERTED
 
 ## Mixed arguments
 
