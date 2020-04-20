@@ -63,3 +63,15 @@ You can specify some at route creation and enter the others live:
 ```
 autofront.create_route(my_mixed_function, arg1, kwarg1=True)
 ```
+
+This will be the output in the browser:
+
+EXAMPLE 3 PRE - TO BE INSERTED
+
+The baked-in args will be displayed before the live arg entry box. The baked-in kwargs will be taken into account even though they are not displayed. You can overwrite them if needed.
+
+EXAMPLE 3 FILLED - TO BE INSERTED
+
+The function will be run with the fixed and live arguments combined.
+
+EXAMPLE 3 POST - TO BE INSERTED
