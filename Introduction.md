@@ -19,7 +19,7 @@ EXAMPLE 1 PRE - TO BE INSERTED
 
 Click on the link to run your function. 
 
-EXAMPLE 2 POST - TO BE INSERTED
+EXAMPLE 1 POST - TO BE INSERTED
 
 Accessing the function on localhost:5000 is great for development and gives you a simple web-based graphical interface for your programs. But you can also easily access the front-end from your phone or a browser on another computer.
 
