@@ -15,5 +15,3 @@ The following link explains how to install packages and run virtual environments
 https://packaging.python.org/tutorials/installing-packages/
 
 Autofront requires Python 3.
-
-[Getting started](https://github.com/JimmyLamothe/autofront/wiki/Getting-started)
