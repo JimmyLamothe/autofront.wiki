@@ -94,10 +94,16 @@ bool:True, list:[int:3, str:4], str:foo = dict:{str:bar : tuple:(float:3.4, int:
 ```
 Make sure to open and close all lists, tuples and dicts as usual.
 
+Commas ',' and equal signs '=' must be escaped with a backslash if used inside a string argument. For example:
+
+```
+str:comma\, equal\=sign
+```
+will be parsed as 'comma, equal=sign'.
+
 To create a route with type indications:
 ```python
 autofront.create_route(live=True, typed=True)
 ```
-
 
 Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular.
