@@ -27,6 +27,11 @@ You can create a route to a script using its filepath and the script kwarg:
 ```python
 autofront.create_route('path_to/my_script.py', script=True)
 ```
+This is equivalent to typing the following in your terminal or shell:
+```
+python path_to/my_script.py
+```
+The script will be executed using the Subprocess module. 
 ## Fixed arguments
 
 If your function call requires fixed arguments, you can specify them following your function:
