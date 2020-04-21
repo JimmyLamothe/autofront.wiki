@@ -14,6 +14,13 @@ my_function()
 ```
 Any print calls will be displayed in the browser window. Any return value will also be displayed in string format.
 
+## Scripts
+
+You can create a route to a script using its filepath and the script kwarg:
+
+```python
+autofront.create_route('path_to/my_script.py', script=True)
+```
 ## Fixed arguments
 
 If your function call requires fixed arguments, you can specify them following your function:
@@ -76,7 +83,24 @@ The function will be run with the fixed and live arguments combined.
 
 EXAMPLE 3 POST - TO BE INSERTED
 
-# Type indications
+## Script arguments
+
+If your script requires command line arguments, these can be baked in or input live, using the same syntax as with functions.
+
+For fixed arguments:
+```
+autofront.create_route(path_to/my_script.py, fixed_arg, script=True)
+```
+For live arguments:
+```
+autofront.create_route(path_to/my_script.py, script=True, live=True)
+```
+For a mix of fixed and live arguments:
+```
+autofront.create_route(path_to/my_script.py, fixed_arg, script=True, live=True)
+```
+
+## Type indications
 
 If you need to specify the type of the arguments you input at runtime, it's possible to do so using type indications. Every argument must be immediately preceded by the type and a colon. Keys and values in dicts must be separated by a colon with spaces around it.
 
