@@ -23,6 +23,13 @@ To activate a custom template, simply specify the directory path when initializi
 autofront.initialize(template_folder=your_directory_path)
 ```
 
+Only initialize autofront once. If you need to modify both keyword arguments, do so in the same function call.
+
+```python
+autofront.initialize(raise_exceptions=True, template_folder=your_directory_path)
+```
+
+# Server launch
 
 Once your routes have been created, starting the server is simple:
 
