@@ -42,7 +42,7 @@ ipaddress:port
 For example:
 
 ```
-192.168.0.179:5000
+192.168.0.172:5000
 ```
 
 You can now run your functions and scripts from any browser connected to your local network.
