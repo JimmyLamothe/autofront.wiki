@@ -78,8 +78,12 @@ EXAMPLE 3 POST - TO BE INSERTED
 
 # Type indications
 
-If you need to specify the type of the arguments you input at runtime, it's possible to do so using type indications. Every argument must be immediately preceded by the type and a colon. Keys and values in dicts must be separated by a colon with spaces around it.                          
-                                                                              
+If you need to specify the type of the arguments you input at runtime, it's possible to do so using type indications. Every argument must be immediately preceded by the type and a colon. Keys and values in dicts must be separated by a colon with spaces around it.
+
+The following basic types are implemented:
+```
+bool - str - int - float - complex - list - tuple - dict
+```
 The following args and kwarg:                                                      
 ```
 True, [3, '4'], foo={'bar' : (3.4, 4)}                                             
@@ -90,10 +94,6 @@ bool:True, list:[int:3, str:4], str:foo = dict:{str:bar : tuple:(float:3.4, int:
 ```
 Make sure to open and close all lists, tuples and dicts as usual.
 
-The following basic types are implemented:
-```
-bool - str - int - float - complex - list - tuple - dict
-```
 To create a route with type indications:
 ```python
 autofront.create_route(live=True, typed=True)
