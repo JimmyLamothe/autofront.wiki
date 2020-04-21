@@ -146,3 +146,17 @@ autofront.create_route(live=True, typed=True)
 ```
 
 Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular.
+
+## Special Route
+
+There is a special route that can be added for development purposes.
+
+### Browser exceptions
+
+By default, runtime exceptions are caught and displayed in the browser in the same way as print calls and return values. It's also possible to raise them as usual with a keyword argument when starting the server.
+
+Another possibility is to add a route to your page allowing you to switch this functionality live, using the following syntax:
+```
+autofront.create_route(autofront.utilities.raise_exceptions)
+```
+This will create a route to a global switch allowing you to turn this behavior on or off.
