@@ -1,7 +1,5 @@
 # Getting started
 
-Autofront is an automatic front-end for Python developers. In theory, any function or script can be run directly from any web browser on your local network.
-
 Basic usage is very simple:
 
 ```python
