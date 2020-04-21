@@ -20,7 +20,7 @@ Users knowlegeable in HTML can customize Autofront's basic template. Download ``
 To activate a custom template, simply specify the directory path when initializing Autofront.
 
 ```python
-autofront.initialize(template_folder=_______your_directory_path_______)
+autofront.initialize(template_folder=your_directory_path)
 ```
 
 
