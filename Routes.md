@@ -102,6 +102,10 @@ For fixed arguments:
 ```
 autofront.create_route(path_to/my_script.py, fixed_arg, script=True)
 ```
+This is equivalent to typing the following in your terminal or shell:
+```
+python path_to/my_script.py fixed_arg
+```
 For live arguments:
 ```
 autofront.create_route(path_to/my_script.py, script=True, live=True)
