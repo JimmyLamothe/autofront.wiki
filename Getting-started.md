@@ -6,6 +6,8 @@ Basic usage is very simple:
 import autofront
 from my_module import my_function
 
+autofront.initialize()
+
 autofront.create_route(my_function)
 
 autofront.run()
