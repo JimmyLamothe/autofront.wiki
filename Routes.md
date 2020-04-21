@@ -7,12 +7,18 @@ The most basic syntax creates a route to a function with no arguments:
 ```python
 autofront.create_route(my_function)
 ```
+Once you start the server, this will be the output in the browser:
+
+EXAMPLE 1 PRE
+
 Clicking on the link is equivalent to running the following python code:
 
 ```python
 my_function()
 ```
 Any print calls will be displayed in the browser window. Any return value will also be displayed in string format.
+
+EXAMPLE 1 POST
 
 ## Scripts
 
