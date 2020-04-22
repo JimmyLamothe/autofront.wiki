@@ -20,6 +20,8 @@ Any print calls will be displayed in the browser window. Any return value will a
 
 ![Example 1 Post](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Post.png)
 
+
+
 ## Scripts
 
 You can create a route to a script using its filepath and the script kwarg:
