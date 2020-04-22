@@ -79,7 +79,7 @@ def my_mixed_function(arg1, arg2, kwarg1=None, kwarg2=None):
 You can specify some at route creation and enter the others live:
 
 ```
-autofront.create_route(my_mixed_function, foo, kwarg1=True)
+autofront.create_route(my_mixed_function, foo, kwarg1='foobar')
 ```
 
 This will be the output in the browser:
