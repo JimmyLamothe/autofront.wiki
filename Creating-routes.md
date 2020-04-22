@@ -92,7 +92,7 @@ The fixed args will be displayed before the live arg entry box. The fixed kwargs
 
 The function will be run with the fixed and live arguments combined.
 
-EXAMPLE 3 POST - TO BE INSERTED
+![Example 3 Post](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Post.png)
 
 ## Script arguments
 
