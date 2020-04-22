@@ -153,6 +153,6 @@ By default, runtime exceptions are caught and displayed in the browser in the sa
 
 Another possibility is to add a route to your page allowing you to switch this functionality live, using the following syntax:
 ```
-autofront.create_route(autofront.utilities.raise_exceptions)
+autofront.create_route(autofront.utilities.browser_exceptions)
 ```
 This will create a route to a global switch allowing you to turn this behavior on or off.
