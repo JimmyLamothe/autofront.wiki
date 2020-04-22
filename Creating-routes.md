@@ -37,13 +37,13 @@ The script will be executed using the Subprocess module.
 If your function call requires fixed arguments, you can specify them following your function:
 
 ```python
-autofront.create_route(my_function, 'arg1', 'arg2', kwarg1=True, kwarg2=False)
+autofront.create_route(my_function, 'foo', 25, kwarg1=True, kwarg2=False)
 ```
 
 This is equivalent to the following code:
 
 ```python
-my_function('arg1', 'arg2', kwarg1=True, kwarg2=False)
+my_function('foo', 25, kwarg1=True, kwarg2=False)
 ```
 
 ## Live arguments
