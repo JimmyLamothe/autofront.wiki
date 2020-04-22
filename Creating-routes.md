@@ -108,11 +108,11 @@ python path_to/my_script.py fixed_arg
 ```
 For live arguments:
 ```
-autofront.create_route(path_to/my_script.py, script=True, live=True)
+autofront.create_route('path_to/my_script.py', script=True, live=True)
 ```
 For a mix of fixed and live arguments:
 ```
-autofront.create_route(path_to/my_script.py, fixed_arg, script=True, live=True)
+autofront.create_route('path_to/my_script.py', 'fixed_arg', script=True, live=True)
 ```
 
 ## Type indications
