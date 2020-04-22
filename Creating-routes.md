@@ -100,7 +100,7 @@ If your script requires command line arguments, these can be baked in or input l
 
 For fixed arguments:
 ```
-autofront.create_route(path_to/my_script.py, fixed_arg, script=True)
+autofront.create_route('path_to/my_script.py', 'fixed_arg', script=True)
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
