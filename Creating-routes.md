@@ -37,7 +37,7 @@ The script will be executed using the Subprocess module.
 If your function call requires fixed arguments, you can specify them following your function:
 
 ```python
-autofront.create_route(my_function, 'foo', 25, kwarg1=True, kwarg2=False)
+autofront.create_route(my_fixed_function, 'foo', 25, kwarg1=True, kwarg2=False)
 ```
 
 This is equivalent to the following code:
@@ -51,7 +51,7 @@ my_function('foo', 25, kwarg1=True, kwarg2=False)
 If you need to choose arguments at runtime, use the live=True keyword argument.
 
 ```python
-autofront.create_route(my_function, live=True)
+autofront.create_route(my_live_function, live=True)
 ```
 
 This will let you input your arguments in the browser.
@@ -100,7 +100,7 @@ If your script requires command line arguments, these can be baked in or input l
 
 For fixed arguments:
 ```
-autofront.create_route('path_to/my_script.py', 'fixed_arg', script=True)
+autofront.create_route('path_to/my_script_args.py', 'fixed_arg', script=True)
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
@@ -108,11 +108,11 @@ python path_to/my_script.py fixed_arg
 ```
 For live arguments:
 ```
-autofront.create_route('path_to/my_script.py', script=True, live=True)
+autofront.create_route('path_to/my_script_args.py', script=True, live=True)
 ```
 For a mix of fixed and live arguments:
 ```
-autofront.create_route('path_to/my_script.py', 'fixed_arg', script=True, live=True)
+autofront.create_route('path_to/my_script_args.py', 'fixed_arg', script=True, live=True)
 ```
 
 ## Type indications
@@ -142,7 +142,7 @@ will be parsed as 'comma, equal=sign'.
 
 To create a route with type indications:
 ```python
-autofront.create_route(live=True, typed=True)
+autofront.create_route(my_typed_function, live=True, typed=True)
 ```
 
 Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular.
