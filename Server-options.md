@@ -16,7 +16,7 @@ Note: Autofront only tries to catch the exceptions thrown by the function call i
 
 ## Custom templates
 
-Users knowlegeable in HTML can customize Autofront's basic template. Download ```functions.html``` from the Github repository and edit it to fit your needs. Consult Flask's [template documentation](https://flask.palletsprojects.com/en/1.1.x/tutorial/templates/) for more information. Custom templates must be named ```functions.html``` and may be placed in any directory. Typically this would be a ```templates``` directory inside your main project directory.
+Users knowlegeable in HTML can customize Autofront's basic template. Download ```functions.html``` from the Github repository and edit it to fit your needs. Consult Flask's [template documentation](https://flask.palletsprojects.com/en/1.1.x/tutorial/templates/) for more information. Custom templates must be named ```functions.html``` and should be placed in a ```templates``` directory inside your main project directory.
 
 To activate a custom template, simply specify the directory path when initializing Autofront.
 
