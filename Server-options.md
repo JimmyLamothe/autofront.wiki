@@ -12,7 +12,7 @@ By default, Autofront displays your routes' runtime exceptions in the browser in
 ```python
 autofront.initialize(raise_exceptions=True)
 ```
-_Note: Autofront only catches the exceptions thrown by the functions in your routes. Any exceptions encountered by Autofront before or after running your functions (for example, when interpreting live arguments) will be raised normally and lead to an error page._
+Note: Autofront only catches the exceptions thrown by the functions in your routes. Any exceptions encountered by Autofront before or after running your functions (for example, when interpreting live arguments) will be raised normally and lead to an error page.
 
 ## Custom templates
 
