@@ -7,5 +7,3 @@ Autofront is an automatic front-end for Python developers. In theory, any functi
 [Creating routes](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes)
 
 [Server options](https://github.com/JimmyLamothe/autofront/wiki/Server-options)
-
-[Custom templates](https://github.com/JimmyLamothe/autofront/wiki/Custom-templates)
