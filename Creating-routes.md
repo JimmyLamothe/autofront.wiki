@@ -9,7 +9,7 @@ autofront.create_route(my_function)
 ```
 Once you start the server, this will be the output in the browser:
 
-EXAMPLE 1 PRE
+![Example 1 Pre](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Pre.png)
 
 Clicking on the link is equivalent to running the following python code:
 
@@ -18,7 +18,7 @@ my_function()
 ```
 Any print calls will be displayed in the browser window. Any return value will also be displayed in string format.
 
-EXAMPLE 1 POST
+![Example 1 Post](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Post.png)
 
 ## Scripts
 
@@ -56,15 +56,15 @@ autofront.create_route(my_function, live=True)
 
 This will let you input your arguments in the browser.
 
-EXAMPLE 2 PRE - TO BE INSERTED
+![Example 2 Pre](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre.png)
 
 Input them just as you would in regular python code, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
 
-EXAMPLE 2 FILLED - TO BE INSERTED
+![Example 2 Filled](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled.png)
 
 The function will be run with the arguments you input at runtime. Here is an example of a possible output.
 
-EXAMPLE 2 POST - TO BE INSERTED
+![Example 2 Post](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Post.png)
 
 ## Mixed arguments
 
@@ -84,11 +84,11 @@ autofront.create_route(my_mixed_function, arg1, kwarg1=True)
 
 This will be the output in the browser:
 
-EXAMPLE 3 PRE - TO BE INSERTED
+![Example 3 Pre](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Pre.png)
 
 The fixed args will be displayed before the live arg entry box. The fixed kwargs will be taken into account even though they are not displayed. You can overwrite them if needed.
 
-EXAMPLE 3 FILLED - TO BE INSERTED
+![Example 3 Filled](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Filled.png)
 
 The function will be run with the fixed and live arguments combined.
 
