@@ -40,4 +40,6 @@ autofront.run()
 
 This will start up a simple Flask server displaying a page with all of the routes you created. See [getting started](https://github.com/JimmyLamothe/autofront/wiki/Getting-started) for information on accessing the server on your local network.
 
+## Host and port options
+
 Both the host and the port can be modified using keyword arguments. The defaults are ```host=0.0.0.0``` and ```port=5000``` to allow for connections on your local network. Specify ```host=None``` and ```port=None``` to make the server only accessible on the computer it's running on. You can specify other values if you know what you are doing. They will be passed on to the Flask server.
