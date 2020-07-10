@@ -92,15 +92,15 @@ autofront.create_route(my_mixed_function, foo, kwarg1='foobar')
 
 This will be the output in the browser:
 
-![Example 3 Pre](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Pre.png)
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Pre.png" width="500">
 
 The fixed args will be displayed before the live arg entry box. The fixed kwargs will be taken into account even though they are not displayed. You can overwrite them if needed.
 
-![Example 3 Filled](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Filled.png)
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Filled.png" width="500">
 
 The function will be run with the fixed and live arguments combined.
 
-![Example 3 Post](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Post.png)
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Post.png" width="500">
 
 ## Script arguments
 
