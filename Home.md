@@ -1,4 +1,4 @@
-Autofront is an automatic front-end for Python. In theory, any function or script can be run directly from any web browser on your local network.
+Autofront is an automatic front-end for Python programs. In theory, any function or script can be run directly from any web browser on your local network.
 
 [Installing](https://github.com/JimmyLamothe/autofront/wiki/Installing)
 
