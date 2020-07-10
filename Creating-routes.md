@@ -24,16 +24,22 @@ Any print calls will be displayed in the browser. Any return value will also be 
 
 ## Scripts
 
-You can create a route to a script using its filepath and the script kwarg:
+You can create a route to a script using its filepath:
 
 ```python
-autofront.create_route('path_to/my_script.py', script=True)
+autofront.create_route('path_to/my_script.py')
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
 python path_to/my_script.py
 ```
-The script will be executed using the Subprocess module. 
+The script will be executed using the Subprocess module.
+
+Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, you can try adding the script kwarg to create_route:
+```
+autofront.create_route('path_to/my_script.py', script=True)
+```
+
 ## Fixed arguments
 
 If your function call requires fixed arguments, you can specify them following your function:
