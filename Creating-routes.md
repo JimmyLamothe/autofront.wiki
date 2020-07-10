@@ -9,7 +9,7 @@ autofront.create_route(my_function)
 ```
 This is what you'll see in the browser once you start the server:
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Pre.png" width="400">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Pre.png" width="500">
 
 Clicking on the link is equivalent to running the following python code:
 
