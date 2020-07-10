@@ -104,7 +104,7 @@ The function will be run with the fixed and live arguments combined.
 
 ## Script arguments
 
-If your script requires command line arguments, these can be baked in or input live, using the same syntax as for functions.
+If your script requires command line arguments, these can be fixed or input live, using the same syntax as for functions.
 
 For fixed arguments:
 ```
