@@ -94,7 +94,7 @@ This will be the output in the browser:
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Pre.png" width="500">
 
-The fixed args will be displayed before the live arg entry box. The fixed kwargs will be taken into account even though they are not displayed. You can overwrite them if needed.
+The fixed args will be displayed before the live arg entry box. The fixed kwargs will be taken into account even though they are not displayed. You can overwrite them with your live kwargs if needed.
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Filled.png" width="500">
 
