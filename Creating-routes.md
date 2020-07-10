@@ -155,13 +155,26 @@ autofront.create_route(my_typed_function, live=True, typed=True)
 
 Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular
 
-## Input functions
+## Input functions and scripts
 
-Functions using input calls are created normally:
+Functions and scripts using input calls are created normally:
 ```python
 autofront.create_route(my_input_function)
+autofront.create_route('path_to/my_input_script.py')
 ```
 
 The builtin input function is replaced by a version that gets user input in the browser:
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%204.png" width="500">
+
+Once the user types in the input, the function or script resolves normally.
+
+##Background functions and scripts
+
+By default, autofront waits for a function or script to finish. But if your route is meant to keep running in the background, use the join kwarg:
+
+```python
+autofront.create_route(my_background_function, join=False)
+autofront.create_route('path_to/my_background_script.py', join=False)
+```
+Autofront uses the multiprocessing module to execute functions and scripts. The join kwarg tells the parent process to wait until the child process has finished before continuing. By setting it to False, the child process keeps running in the background while you can run other routes normally.
