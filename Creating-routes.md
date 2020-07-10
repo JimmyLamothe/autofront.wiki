@@ -42,7 +42,7 @@ autofront.create_route('path_to/my_script.py', script=True)
 
 ## Fixed arguments
 
-If your function call requires fixed arguments, add them to create_route after your function:
+If your function call requires fixed arguments, add them to create_route:
 
 ```python
 autofront.create_route(my_fixed_function, 'foo', 25, kwarg1=True, kwarg2=False)
