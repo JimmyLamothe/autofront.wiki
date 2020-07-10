@@ -58,7 +58,7 @@ Autofront uses the multiprocessing module to run functions and scripts in child 
 ```python
 autofront.initialize(timeout=5, worker_limit=10)
 ```
-You can also change the timeout value for individual routes, see 
+You can also change the timeout value for individual routes, see [Creating routes - Timeout values](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#timeout-value).
 
 
 ## Multiple server options
