@@ -63,6 +63,7 @@ autofront.create_route(my_live_function, live=True)
 ```
 
 This will let you input your arguments in the browser.
+
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre.png" width="500">
 
 Input them just as you would in regular python code, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
