@@ -7,7 +7,7 @@ The most basic syntax creates a route to a function with no arguments:
 ```python
 autofront.create_route(my_function)
 ```
-Once you start the server, this will be the output in the browser:
+This is what you'll see in the browser once you start the server:
 
 ![Example 1 Pre](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Pre.png)
 
