@@ -3,25 +3,25 @@
 ## Functions
 
 The most basic syntax creates a route to a function with no arguments:
-
+<br/>
 ```python
 autofront.create_route(my_function)
 ```
-
+<br/>
 This is what you'll see in the browser once you start the server:
-
+<br/>
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Pre.png" width="500">
-
+<br/>
 Clicking on the link is equivalent to running the following python code:
-
+<br/>
 ```python
 my_function()
 ```
-
+<br/>
 Any print calls will be displayed in the browser. Any return value will also be displayed in string form.
-
+<br/>
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Post.png" width="500">
-
+<br/>
 ## Scripts
 
 You can create a route to a script using its filepath and the script kwarg:
