@@ -1,11 +1,8 @@
 # Server initialization
 
-You can change server options by initializing autofront before creating your routes. This initializes the server with default options:
+You can change server options by initializing autofront before creating your routes with ```autofront.initialize```.
 
-```python
-autofront.initialize()
-```
-Without any kwargs, this doesn't change anything as create_route automatically initializes the server with default options if it hasn't been done manually.
+NOTE: This must be done before creating any routes, otherwise all your routes will be cleared from memory. Creating your first route automatically runs ```autofront.initialize``` with default options if you have not done it manually.
 
 ## Top display
 
