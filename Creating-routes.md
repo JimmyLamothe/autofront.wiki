@@ -66,13 +66,13 @@ This will let you input your arguments in the browser.
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre.png" width="500">
 
-Input them just as you would in regular python code, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
+Input them just as you would in python, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
 
-![Example 2 Filled](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled.png)
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled.png" width="500">
 
 The function will be run with the arguments you input at runtime. Here is an example of a possible output.
 
-![Example 2 Post](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Post.png)
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Post.png" width="500">
 
 ## Mixed arguments
 
