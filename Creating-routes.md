@@ -177,4 +177,4 @@ By default, autofront waits for a function or script to finish. But if your rout
 autofront.create_route(my_background_function, join=False)
 autofront.create_route('path_to/my_background_script.py', join=False)
 ```
-Autofront uses the multiprocessing module to execute functions and scripts. The join kwarg tells the parent process to wait until the child process has finished before continuing. By setting it to False, the child process keeps running in the background while you can run other routes normally.
+Autofront uses the multiprocessing module to execute functions and scripts. The join kwarg tells the parent process to wait until the child process has terminated before continuing. By setting it to False, the child process keeps running in the background while you can run other routes normally.
