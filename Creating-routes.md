@@ -108,7 +108,7 @@ If your script requires command line arguments, these can be baked in or input l
 
 For fixed arguments:
 ```
-autofront.create_route('path_to/my_script_args.py', 'fixed_arg', script=True)
+autofront.create_route('path_to/my_script_args.py', 'fixed_arg')
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
@@ -116,11 +116,11 @@ python path_to/my_script.py fixed_arg
 ```
 For live arguments:
 ```
-autofront.create_route('path_to/my_script_args.py', script=True, live=True)
+autofront.create_route('path_to/my_script_args.py', live=True)
 ```
 For a mix of fixed and live arguments:
 ```
-autofront.create_route('path_to/my_script_args.py', 'fixed_arg', script=True, live=True)
+autofront.create_route('path_to/my_script_args.py', 'fixed_arg', live=True)
 ```
 
 ## Type indications
