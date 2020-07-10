@@ -1,33 +1,42 @@
 # Server initialization
 
-Initialize autofront before creating your routes:
+You can change server options by initializing autofront before creating your routes. This initializes the server with default options:
 
 ```python
 autofront.initialize()
 ```
-## Browser exceptions
+Without any kwargs, this doesn't change anything as create_route automatically initializes the server with default options if it hasn't been done manually.
 
-By default, Autofront displays your routes' runtime exceptions in the browser instead of raising them. This behavior can be changed with the raise_exceptions keyword argument.
+## Top display
+
+By default, autofront displays print calls and return values after all route commands. You can change this so the display is at the top of your page:
 
 ```python
-autofront.initialize(raise_exceptions=True)
+autofront.initialize(top=True)
 ```
-Note: Autofront only tries to catch the exceptions thrown by the function call in your route. Any exceptions encountered by Autofront before or after running your functions (for example, when interpreting live arguments) will be raised normally and lead to an error page.
+
+## Print exceptions
+
+By default, Autofront tries to display your routes' runtime exceptions in the browser. If you prefer exceptions to be displayed in the console, use the print_exceptions kwarg:
+
+```python
+autofront.initialize(print_exceptions=False)
+```
 
 ## Custom templates
 
 Users knowlegeable in HTML can customize Autofront's basic template. Download ```functions.html``` from the Github repository and edit it to fit your needs. Consult Flask's [template documentation](https://flask.palletsprojects.com/en/1.1.x/tutorial/templates/) for more information. Custom templates must be named ```functions.html``` and should be placed in a ```templates``` directory inside your main project directory.
 
-To activate a custom template, simply specify the directory path when initializing Autofront.
+To activate a custom template, use the template_folder kwarg:
 
 ```python
-autofront.initialize(template_folder=your_directory_path)
+autofront.initialize(template_folder='path/to/my/template')
 ```
 
-Only initialize autofront once. If you need to modify both keyword arguments, do so in the same function call.
+Only initialize autofront once. If you need to modify more than one keyword argument, do so in the same function call.
 
 ```python
-autofront.initialize(raise_exceptions=True, template_folder=your_directory_path)
+autofront.initialize(template_folder='path/to/my/template', static_folder='path/to/my/static')
 ```
 
 # Server launch
