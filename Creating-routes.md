@@ -64,6 +64,14 @@ This will execute the following function call:
 my_function('foo', 25, kwarg1=True, kwarg2=False)
 ```
 
+If you want to create a route to the same function or script with different arguments, you have to specify a different title for at least one:
+
+```python
+autofront.create_route(my_fixed_function, 'foo', title='my_fixed_function(foo)')
+autofront.create_route(my_fixed_function, 'bar', title='my_fixed_function(bar)')
+```
+
+
 ## Live arguments
 
 If you need to choose arguments at runtime, use the live=True keyword argument.
