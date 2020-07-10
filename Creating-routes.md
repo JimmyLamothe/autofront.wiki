@@ -48,7 +48,7 @@ If your function call requires fixed arguments, add them to create_route after y
 autofront.create_route(my_fixed_function, 'foo', 25, kwarg1=True, kwarg2=False)
 ```
 
-This is equivalent to the following code:
+This will execute the following function call:
 
 ```python
 my_function('foo', 25, kwarg1=True, kwarg2=False)
