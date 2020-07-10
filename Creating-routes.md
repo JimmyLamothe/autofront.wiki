@@ -16,7 +16,7 @@ Clicking on the link is equivalent to running the following python code:
 ```python
 my_function()
 ```
-Any print calls will be displayed in the browser window. Any return value will also be displayed in string format.
+Any print calls will be displayed in the browser. Any return value will also be displayed in string form.
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Post.png" width="500">
 
