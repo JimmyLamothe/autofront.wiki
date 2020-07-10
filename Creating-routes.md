@@ -153,14 +153,14 @@ To create a route with type indications:
 autofront.create_route(my_typed_function, live=True, typed=True)
 ```
 
-Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular.
+Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular
 
-## Browser exceptions
+## Input functions
 
-By default, runtime exceptions are caught and displayed in the browser in the same way as print calls and return values. It's also possible to raise them as usual with a keyword argument when starting the server.
-
-Another possibility is to add a route to your page allowing you to switch this functionality live, using the following syntax:
+Functions using input calls are created normally:
+```python
+autofront.create_route(my_input_function)
 ```
-autofront.create_route(autofront.utilities.browser_exceptions)
-```
-This will create a route to a global switch allowing you to turn this behavior on or off.
+
+The builtin input function is replaced by a version that gets user input in the browser:
+
