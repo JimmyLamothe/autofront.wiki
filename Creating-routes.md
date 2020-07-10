@@ -70,7 +70,7 @@ Input them just as you would in python, separated by commas. They will be interp
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled.png" width="500">
 
-The function will be run with the arguments you input at runtime. This is a possible output:
+The function will be run with the arguments you input at runtime. This could be the result:
 
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Post.png" width="500">
 
