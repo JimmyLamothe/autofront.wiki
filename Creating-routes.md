@@ -1,6 +1,6 @@
 # Routes
 
-## Basic
+## Functions
 
 The most basic syntax creates a route to a function with no arguments:
 
