@@ -40,6 +40,16 @@ Autofront should automatically detect that a filepath is pointing to a script. I
 autofront.create_route('path_to/my_script.py', script=True)
 ```
 
+## Titles
+
+You can change the displayed name of your function or script using the title kwarg:
+
+```python
+autofront.create_route('path_to/my_script.py', title='My script')
+```
+
+
+
 ## Fixed arguments
 
 If your function call requires fixed arguments, add them to create_route:
@@ -169,7 +179,7 @@ The builtin input function is replaced by a version that gets user input in the 
 
 Once the user types in the input, the function or script resolves normally.
 
-##Background functions and scripts
+## Background functions and scripts
 
 By default, autofront waits for a function or script to finish. But if your route is meant to keep running in the background, use the join kwarg:
 
