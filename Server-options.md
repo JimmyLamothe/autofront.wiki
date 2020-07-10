@@ -27,7 +27,7 @@ Users knowlegeable in HTML can customize autofront's basic template. Download ``
 To activate a custom template, use the template_folder kwarg:
 
 ```python
-autofront.initialize(template_folder='path/to/my/template') 
+autofront.initialize(template_folder='my_project/template') 
 ```
 
 ## Custom CSS and Javascript
@@ -63,7 +63,7 @@ You can also change the timeout value for individual routes, see [Creating route
 Only initialize autofront once. If you need to modify more than one keyword argument, do so in the same function call.
 
 ```python
-autofront.initialize(template_folder='path/to/my/template', static_folder='path/to/my/static')
+autofront.initialize(template_folder='my_project/template', static_folder='my_project/static')
 ```
 
 # Server launch
