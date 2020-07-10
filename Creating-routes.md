@@ -164,3 +164,4 @@ autofront.create_route(my_input_function)
 
 The builtin input function is replaced by a version that gets user input in the browser:
 
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%204.png" width="500">
