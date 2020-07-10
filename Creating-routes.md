@@ -196,3 +196,14 @@ autofront.create_route(my_background_function, join=False)
 autofront.create_route('path_to/my_background_script.py', join=False)
 ```
 Autofront uses the multiprocessing module to execute functions and scripts. The join kwarg tells the parent process to wait until the child process has terminated before continuing. By setting it to False, the child process keeps running in the background while you can run other routes normally.
+
+## Timeout value
+
+If a function or script hangs or you want a background function to stop after a certain number of seconds, use the timeout kwarg:
+
+```python
+autofront.create_route(my_background_function, join=False, timeout=300)
+autofront.create_route('path_to/my_hanging_script.py', timeout=5)
+```
+
+By default, all scripts and functions are set to timeout after 10 seconds. This can be modified for each route with the timeout option or as a default value when initializing the server. See [Server options](
