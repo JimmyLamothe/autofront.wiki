@@ -44,7 +44,7 @@ Use the static_folder kwarg to point to your 'static' path when initializing the
 autofront.initialize(static_folder='my_project/static')
 ```
 
-You can also create other CSS and Javascript files and point to them in a custom HTML template. This is explained in the [Flask docs](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and is left to experienced developers to figure out for themselves. All files must be in the static folder and be linked in the custom ```functions.html``` file. You will also need to link to them in a custom ```browser_input.html``` file if you use input calls. If you simply modify the ```main.css``` file, the changes will update by default.
+You can also create other CSS and Javascript files and point to them in a custom HTML template. This is explained in the [Flask docs](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and is left to experienced developers to figure out for themselves. All files must be in the static folder and be linked in the custom ```functions.html``` file. You will also need to link to them in a custom ```browser_input.html``` file if you use input calls. If you simply modify the ```main.css``` file, the changes will update automatically.
 
 NOTE: When modifying CSS, many browsers keep the original CSS file in cache and won't display your changes. You might have to clear your browser cache to see changes.
 
