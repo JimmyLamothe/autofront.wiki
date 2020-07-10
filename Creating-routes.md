@@ -36,7 +36,7 @@ python path_to/my_script.py
 The script will be executed using the Subprocess module.
 
 Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, you can try adding the script kwarg to create_route:
-```
+```python
 autofront.create_route('path_to/my_script.py', script=True)
 ```
 
@@ -63,8 +63,7 @@ autofront.create_route(my_live_function, live=True)
 ```
 
 This will let you input your arguments in the browser.
-
-![Example 2 Pre](https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre.png)
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre.png" width="500">
 
 Input them just as you would in regular python code, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
 
