@@ -131,11 +131,11 @@ The following basic types are implemented:
 ```
 bool - str - int - float - complex - list - tuple - dict
 ```
-The following args and kwarg:                                                      
+For example, the following args and kwarg:                                                      
 ```
 True, [3, '4'], foo={'bar' : (3.4, 4)}                                             
 ```
-must be input as:
+should be input as:
 ```
 bool:True, list:[int:3, str:4], str:foo = dict:{str:bar : tuple:(float:3.4, int:4)}
 ```
