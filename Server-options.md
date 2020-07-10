@@ -49,7 +49,17 @@ autofront.initialize(static_folder='my_project/static')
 
 You can also create other CSS and Javascript files and point to them in a custom HTML template. This is explained in the [Flask docs](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and is left to experienced developers to figure out for themselves. All files must be in the static folder and be linked in the custom ```functions.html``` file. You will also need to link to them in a custom ```browser_input.html``` file if you use input calls. If you simply modify the ```main.css``` file, the changes will update by default.
 
-NOTE: When modifying CSS, many browsers keep the original CSS file in cache and won't display your changes. You might have to clear your broswer cache to see changes. 
+NOTE: When modifying CSS, many browsers keep the original CSS file in cache and won't display your changes. You might have to clear your browser cache to see changes.
+
+## Timeout and worker limit options
+
+Autofront uses the multiprocessing module to run functions and scripts in child processes called workers. For safety reasons, functions and scripts are stopped automatically if they time out or too many processes are running at once. By default, functions time out after 10 seconds and there is a limit of 20 active workers. If these values are too low (for example, if you have a function with a long running time or need to run many background processes) or too high (perhaps the server slows down and becomes unresponsive), you can change them in the server options:
+
+```python
+autofront.initialize(timeout=5, worker_limit=10)
+```
+You can also change the timeout value for individual routes, see 
+
 
 ## Multiple server options
 
