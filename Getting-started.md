@@ -20,13 +20,19 @@ A Flask server will launch at 0.0.0.0:5000. Access it from any browser on the sa
 
 This is useful for development and gives you a simple web-based interface for your programs. But you can also easily access the server from your phone or another computer on the local network.
 
-First, you need the local ip address of the computer running autofront. This step varies from system to system. On Mac or Linux, type the following command in the terminal:
+First, you need the local ip address of the computer running autofront. This step varies from system to system. On Mac, type the following command in the terminal:
 
 ```
 ipconfig getifaddr en0
 ```
 
 Here is the procedure for [Windows 10](https://support.microsoft.com/fr-ca/help/4026518/windows-10-find-your-ip-address)
+
+The procedure varies per Linux installation, it's probably best to look for it on Google. You can try to look for your internet adapter's inet value here:
+ 
+```
+ip a
+```
 
 Enter your address and port in your browser in the following format:
 
