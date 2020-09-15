@@ -15,7 +15,7 @@ autofront.run()
 * Create routes to your functions.
 * Start the server.
 
-A Flask server will launch at 0.0.0.0:5000. Access it from any browser on the same computer. You'll find a page with the name of your function and a "Go" button. Click it to run your function.
+A Flask server will launch at 0.0.0.0:5000 (or localhost:5000). Access it from any browser on the same computer. You'll find a page with the name of your function and a "Go" button. Click it to run your function.
 
 
 This is useful for development and gives you a simple web-based interface for your programs. But you can also easily access the server from your phone or another computer on the local network.
@@ -26,15 +26,15 @@ First, you need the local ip address of the computer running autofront. This ste
 ipconfig getifaddr en0
 ```
 
-Here is the procedure for [Windows 10](https://support.microsoft.com/fr-ca/help/4026518/windows-10-find-your-ip-address)
+This link gives the procedure for [Windows 10](https://support.microsoft.com/fr-ca/help/4026518/windows-10-find-your-ip-address)
 
-The procedure varies per Linux installation, it's probably best to look for it on Google. You can try to look for your internet adapter's inet value here:
+For Linux, the exact procedure varies, it's probably best to look it up for your system on Google. You can try finding your network adapter's inet value in the output of this command:
  
 ```
 ip a
 ```
 
-Enter your address and port in your browser in the following format:
+Once you have the address, enter it in your browser in the following format, adding the port (default 5000) at the end:
 
 ```
 ipaddress:port
