@@ -102,15 +102,15 @@ This tests that script input calls function properly. Clicking on this route sho
 autofront.create_route('conditional_input_script.py', live=True)
 ```
 ### Required input:
-If you enter a single argument in the live args, the script will ask you to play a simple matching game by entering it a second time in an input call.
+If you enter a single argument in the live argument box on the main page, the script will ask you to play a simple matching game by entering it a second time on the input page.
 
-If you enter more than one argument in the live args, it won't ask for input.
+If you enter more than one argument on the main page, it won't ask for input.
 ### Expected output:
-If you entered an argument in the live args and the same one in the input page:
+If you entered an argument in the live argument box and the same one on the input page:
 ```
 You won!
 ```
-If you entered an argument in the live args and a different one in the input page:
+If you entered an argument in the live argument box and a different one on the input page:
 ```
 You lost!
 ```
