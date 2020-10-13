@@ -252,7 +252,7 @@ True <class 'bool'>
 [3, '4'] <class 'list'>
 {'foo': (3.4, 4)} <class 'dict'>
 ```
-Go here (https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#type-indications) to read more about the type indication syntax.
+Go [here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#type-indications) to read more about the type indication syntax.
 
 ## Route using a mix of live keyword and positional arguments with type indications
 ```
