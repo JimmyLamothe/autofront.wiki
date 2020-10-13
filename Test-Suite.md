@@ -229,9 +229,29 @@ Return value: ['foo', ' bar', 'foobar', 'barfoo']
 autofront.create_route('simple_script_live.py', live=True)
 ```
 ### Required input:
-Type any number of words separated by commas. Ex: ```arg1, arg2```
+Type any number of words separated by spaces. Ex: ```arg1 arg2```
 
 ### Expected output:
 ```Runtime arguments: [local script filepath, 'arg1', ' arg2']
 ```
-Note that the syntax for scripts uses 
+Note that the syntax for scripts uses the standard command-line interface with arguments separated by spaces instead of commas. To keep things simple for the user, separating arguments with commas will also work.
+
+## Route using live positional arguments with type indications
+```
+autofront.create_route(types, live=True, typed=True)
+```
+### Required input:
+Copy the following precisely:
+```
+bool:True, list:[int:3, str:4], dict:{str:foo : tuple:(float:3.4, int:4)} 
+```
+### Expected output:
+```
+Here are your args and their type:
+True <class 'bool'>
+In string form: True
+[3, '4'] <class 'list'>
+In string form: [3, '4']
+{'foo': (3.4, 4)} <class 'dict'>
+In string form: {'foo': (3.4, 4)}
+```
