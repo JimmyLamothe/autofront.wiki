@@ -232,7 +232,8 @@ autofront.create_route('simple_script_live.py', live=True)
 Any number of words separated by spaces. Ex: ```arg1 arg2```
 
 ### Expected output:
-```Runtime arguments: [local script filepath, 'arg1', ' arg2']
+```
+Runtime arguments: [local script filepath, 'arg1', ' arg2']
 ```
 Note that the syntax for scripts uses the standard command-line interface with arguments separated by spaces instead of commas. To keep things simple for the user, separating arguments with commas will also work.
 
