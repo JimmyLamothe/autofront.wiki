@@ -10,4 +10,4 @@ Autofront uses Flask for the web server and will install it as a dependency if n
 
 This link explains how to [install packages and virtual environments](https://packaging.python.org/tutorials/installing-packages/).
 
-Autofront supports Python 3.5 and up.
+Autofront supports Python 3.6 and up on Mac, Linux and Windows.
