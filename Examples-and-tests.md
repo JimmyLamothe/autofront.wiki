@@ -6,4 +6,4 @@ While autofront attempts to accomodate a wide range of needs, a typical user wan
 
 The following links explain the required inputs and expected outputs for each test.
 
-[Main Test Suite] (https://github.com/JimmyLamothe/autofront/wiki/Test-Suite)
+[Main Test Suite](https://github.com/JimmyLamothe/autofront/wiki/Test-Suite)
