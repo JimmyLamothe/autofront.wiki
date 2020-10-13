@@ -249,9 +249,69 @@ bool:True, list:[int:3, str:4], dict:{str:foo : tuple:(float:3.4, int:4)}
 ```
 Here are your args and their type:
 True <class 'bool'>
-In string form: True
 [3, '4'] <class 'list'>
-In string form: [3, '4']
 {'foo': (3.4, 4)} <class 'dict'>
-In string form: {'foo': (3.4, 4)}
 ```
+Go here (https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#type-indications) to read more about the type indication syntax.
+
+## Route using a mix of live keyword and positional arguments with type indications
+```
+autofront.create_route(types_kwarg, live=True, typed=True)
+```
+### Required input:
+Copy the following:
+```
+str:foo, int:4, str:bool1=bool:True, str:bool2=bool:False
+```
+### Expected output:
+```
+Here are your args and their type:
+foo <class 'str'>
+4 <class 'int'>
+Here are your kwargs and their type:
+Key: bool1 <class 'str'>
+Value: True <class 'bool'>
+Key: bool2 <class 'str'>
+Value: False <class 'bool'>
+```
+
+## Route with typed arguments and a return value
+```
+autofront.create_route(return_value_types_args, live=True, typed=True)
+```
+### Required input:
+Copy the following:
+```
+int:3, str:a, str:kwarg1=int:4
+```
+### Expected output:
+```
+Return value: [(3, 'a'), {'kwarg1': 4}]
+```
+
+## Route to a function that should print an exception
+```
+autofront.create_route(bugged_function)
+```
+### Expected output:
+```
+IndexError
+list index out of range
+```
+By default, autofront displays exceptions encoutered by your functions and scripts in the browser. This behavior can be changed to print them in the console when initializing autofront:
+```
+autofront.initialize(print_exceptions=False)
+```
+Note that exceptions raised by autofront itself will be raised as normal and the error message will print to the console, not the browser. It's also possible that some exceptions in your functions and scripts will fail to print to the browser. When an exception can't be handled by autofront, an error page will be displayed and you can find the debugging information in the console.
+
+## Route to a script that should print an exception
+```
+autofront.create_route('bugged_script.py')
+```
+### Expected output:
+Traceback (most recent call last):
+File "/Users/jimmy/Programming/Python/autofront/autofront/local/bugged_script.py", line 9, in <module>
+divsion_by_zero = 1/0
+ZeroDivisionError: division by zero
+```
+Script execution exceptions should also be displayed in the browser.
