@@ -154,7 +154,7 @@ After 3 seconds, the script should write ```Time elapsed``` to a file called ```
 ```
 autofront.create_route('background_script.py', title='timeout test', timeout=2)
 ```
-###Expected output:
+### Expected output:
 ```
 background_script.py timed out before completion.
 You can change the timeout value with a kwarg:
@@ -167,7 +167,7 @@ This uses the same script, but uses a timeout value lower than the script takes 
 autofront.create_route(positional, live=True)
 ```
 ### Required input:
-Type the following in input box: ```foo, bar```
+Type the following in the input box: ```foo, bar```
 
 ### Expected output:
 ```
@@ -180,7 +180,7 @@ Tests live positional arguments. All arguments are interpreted as strings unless
 autofront.create_route(keywords, live=True)
 ```
 ### Required input:
-Type the following in input box: ```kwarg1=foo, kwarg2=bar```
+```kwarg1=foo, kwarg2=bar```
 
 ### Expected output:
 ```
@@ -193,7 +193,7 @@ Tests live keyword arguments. Ignores spaces around the equal sign if any.
 autofront.create_route(combined, live=True)
 ```
 ### Required input:
-Type the following in input box: ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
+```foo, bar, kwarg1=foobar, kwarg2=barfoo```
 
 ### Expected output:
 ```
@@ -204,7 +204,7 @@ Combined: barfoo foobar bar foo
 autofront.create_route(mixed_args, 'fixed1', 'fixed2', live=True)
 ```
 ### Required input:
-Type the following in input box: ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
+```foo, bar, kwarg1=foobar, kwarg2=barfoo```
 
 ### Expected output:
 ```
@@ -217,7 +217,7 @@ This syntax is for functions that combine built-in positional arguments with liv
 autofront.create_route(return_value_args, live=True)
 ```
 ### Required input:
-Type the following in input box: ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
+```foo, bar, kwarg1=foobar, kwarg2=barfoo```
 
 ### Expected output:
 ```
@@ -229,7 +229,7 @@ Return value: ['foo', ' bar', 'foobar', 'barfoo']
 autofront.create_route('simple_script_live.py', live=True)
 ```
 ### Required input:
-Type any number of words separated by spaces. Ex: ```arg1 arg2```
+Any number of words separated by spaces. Ex: ```arg1 arg2```
 
 ### Expected output:
 ```Runtime arguments: [local script filepath, 'arg1', ' arg2']
@@ -241,7 +241,6 @@ Note that the syntax for scripts uses the standard command-line interface with a
 autofront.create_route(types, live=True, typed=True)
 ```
 ### Required input:
-Copy the following precisely:
 ```
 bool:True, list:[int:3, str:4], dict:{str:foo : tuple:(float:3.4, int:4)} 
 ```
@@ -259,7 +258,6 @@ Go [here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#type-in
 autofront.create_route(types_kwarg, live=True, typed=True)
 ```
 ### Required input:
-Copy the following:
 ```
 str:foo, int:4, str:bool1=bool:True, str:bool2=bool:False
 ```
@@ -280,7 +278,6 @@ Value: False <class 'bool'>
 autofront.create_route(return_value_types_args, live=True, typed=True)
 ```
 ### Required input:
-Copy the following:
 ```
 int:3, str:a, str:kwarg1=int:4
 ```
@@ -309,6 +306,7 @@ Note that exceptions raised by autofront itself will be raised as normal and the
 autofront.create_route('bugged_script.py')
 ```
 ### Expected output:
+```
 Traceback (most recent call last):
 File "/Users/jimmy/Programming/Python/autofront/autofront/local/bugged_script.py", line 9, in <module>
 divsion_by_zero = 1/0
