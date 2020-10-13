@@ -118,3 +118,120 @@ If you entered more than one argument in the live args:
 ```
 Can't play match the args with so many args!
 ```
+
+## Route to cat game
+```
+autofront.create_route('test_joelle.py')
+```
+This is a simple cat game with a hidden ending, written by my niece. I keep it in the test suite out of nostalgia, as it is conceptually similar to the regular input script test. It did catch one bug that had slipped through! Feel free to play it or not as you wish.
+
+## Route to function with user input
+```
+autofront.create_route(input_function)
+```
+### Required input:
+Enter any two values in the input prompts.
+
+### Expected output:
+```
+Return value: They said [input1] and [input2]
+```
+This test checks if input functions work properly. It's basically identical to the input script test, except that it's a function.
+
+## Route to script meant to run in background
+```
+autofront.create_route('background_script.py', join=False)
+```
+The join=False keyword argument tells autofront not to wait for the script to finish execution before returning to the main page. This can also be used with functions that need to run in the background.
+
+### Required action:
+Before running this test, make sure to delete ```logger.txt``` in the tests folder.
+
+### Expected output:
+After 3 seconds, the script should write ```Time elapsed``` to a file called ```logger.txt``` in the tests folder.
+
+## Route to script that times out before completion
+```
+autofront.create_route('background_script.py', title='timeout test', timeout=2)
+```
+###Expected output:
+```
+background_script.py timed out before completion.
+You can change the timeout value with a kwarg:
+autofront.create_route(my_function, timeout=value_in_seconds)
+```
+This uses the same script, but uses a timeout value lower than the script takes to complete ```(timeout=2)``` and waits for it to complete (no ```join=False``` kwarg).
+
+## Route requiring live positional arguments
+```
+autofront.create_route(positional, live=True)
+```
+### Required input:
+Type the following in input box: ```foo, bar```
+
+### Expected output:
+```
+Positional bar foo
+```
+Tests live positional arguments. All arguments are interpreted as strings unless the ```typed=True``` keyword argument is used.
+
+## Route requiring live keyword arguments
+```
+autofront.create_route(keywords, live=True)
+```
+### Required input:
+Type the following in input box: ```kwarg1=foo, kwarg2=bar```
+
+### Expected output:
+```
+Keywords: bar foo
+```
+Tests live keyword arguments. Ignores spaces around the equal sign if any.
+
+## Route with live positional and keyword arguments
+```
+autofront.create_route(combined, live=True)
+```
+### Required input:
+Type the following in input box: ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
+
+### Expected output:
+```
+Combined: barfoo foobar bar foo
+```
+## Route with a mix of fixed and live arguments
+```
+autofront.create_route(mixed_args, 'fixed1', 'fixed2', live=True)
+```
+### Required input:
+Type the following in input box: ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
+
+### Expected output:
+```
+Builtin: foobar barfoo bar foo fixed2 fixed1
+```
+This syntax is for functions that combine built-in positional arguments with live arguments.
+
+## Route with live arguments and a return value
+```
+autofront.create_route(return_value_args, live=True)
+```
+### Required input:
+Type the following in input box: ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
+
+### Expected output:
+```
+Return value: ['foo', ' bar', 'foobar', 'barfoo']
+```
+
+## Route to script with live command-line arguments
+```
+autofront.create_route('simple_script_live.py', live=True)
+```
+### Required input:
+Type any number of words separated by commas. Ex: ```arg1, arg2```
+
+### Expected output:
+```Runtime arguments: [local script filepath, 'arg1', ' arg2']
+```
+Note that the syntax for scripts uses 
