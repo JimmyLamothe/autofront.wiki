@@ -323,6 +323,9 @@ ZeroDivisionError: division by zero
 ```
 Script execution exceptions should also be displayed in the browser.
 
+# Custom CSS and HTML tests
+
+
 # Detect tests
 
 ```detect_test.py``` tests two routes to ensure functions and scripts are detected properly.
