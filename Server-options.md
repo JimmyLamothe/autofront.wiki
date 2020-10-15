@@ -14,7 +14,7 @@ autofront.initialize(top=True)
 
 ## Print exceptions
 
-By default, autofront tries to display your routes' runtime exceptions in the browser. If you prefer exceptions to be displayed in the console, use the print_exceptions kwarg:
+By default, autofront tries to display your routes' runtime exceptions in the browser. If you prefer exceptions to be displayed in the console, use the print_exceptions keyword argument:
 
 ```python
 autofront.initialize(print_exceptions=False)
