@@ -85,10 +85,12 @@ autofront.create_route('import_script.py')
 ```
 ### Expected output:
 ```
-[System path] #starting with the 'autotest.py' dir and the autofront local dir
-[Current working directory] #where 'autotest.py' is located
-[__file__] #should be in the autofront local directory
+[System path]
+[Current working directory]
+[__file__]
 ```
+The system path should start with the ```autotest.py``` directory, followed by the directory where autofront is installed. The current working directory should be where ```autotest.py``` is located. __file__ should be a script located in ```autofront/local``` in your autofront installation.
+
 ## Route to script with user input
 ```
 autofront.create_route('input_script.py')
