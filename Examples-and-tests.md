@@ -339,7 +339,7 @@ This should simply load the standard test suite. Text should be in red.
 
 ### Expected output:
 
-This should simply add ```Template Test``` at the top of the page, before the standard test suite.
+This should simply add ```Template Test``` at the top of the page, before the standard test suite. Output should print at the bottom of the page.
 
 # Detect tests
 
