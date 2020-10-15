@@ -341,6 +341,10 @@ This should simply load the standard test suite. Text should be in red.
 
 This should simply add ```Template Test``` at the top of the page, before the standard test suite. Output should print at the bottom of the page.
 
+# Default test
+
+```autodefault.py``` is a simple test to make sure that default initialization of the server works without ```autofront.initialize```.
+
 # Detect tests
 
 ```detect_test.py``` tests two routes to ensure functions and scripts are detected properly.
