@@ -4,10 +4,6 @@ While autofront attempts to accomodate a wide range of needs, a typical user wan
 
 ```autofront.create_route(my_function)```
 
-The following links explain the required inputs and expected outputs for each test.
-
-[Main Test Suite](https://github.com/JimmyLamothe/autofront/wiki/Test-Suite)
-
 # Test suite
 ```autotest.py``` is the main test suite for autofront. It's also a good reference for the syntax used in different routes. If you're having trouble creating a route, the first step should probably be to find a similar route in autotest and make sure it works on your system. If it does, check to make sure you've followed the same syntax in creating your route.
 
