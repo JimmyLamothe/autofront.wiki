@@ -215,3 +215,5 @@ autofront.create_route('path_to/my_hanging_script.py', timeout=5)
 ```
 
 By default, all scripts and functions are set to timeout after 60 seconds. This can be modified for each route with the timeout option or as a default value when initializing the server. See [Server options](https://github.com/JimmyLamothe/autofront/wiki/Server-options) for more information.
+
+See 
