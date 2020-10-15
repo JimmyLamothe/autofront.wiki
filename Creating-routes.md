@@ -112,7 +112,7 @@ This will be the output in the browser:
 
 The fixed args will be displayed before the live arg entry box. The fixed kwargs will be taken into account even though they are not displayed. You can overwrite them with your live kwargs if needed.
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%203%20Filled%20Cropped.png" width="600">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%203%20Filled%20Cropped.png" width="550">
 
 The function will be run with the fixed and live arguments combined.
 
