@@ -322,3 +322,21 @@ divsion_by_zero = 1/0
 ZeroDivisionError: division by zero
 ```
 Script execution exceptions should also be displayed in the browser.
+
+# Detect tests
+
+```detect_test.py``` points to two routes to ensure functions and scripts are detected properly.
+
+## Function detection
+
+```autofront.create_route(detect_function)```
+
+### Expected output
+``` This is a function ```
+
+## Script detection
+```autofront.create_route('detect_script.py')```
+
+### Expected output
+``` This is a script ```
+
