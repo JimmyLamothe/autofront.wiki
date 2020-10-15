@@ -33,7 +33,7 @@ python path_to/my_script.py
 ```
 The script will be executed using the subprocess module.
 
-Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, you can try adding the script kwarg to create_route:
+Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, try adding the script kwarg to create_route:
 ```python
 autofront.create_route('path_to/my_script.py', script=True)
 ```
