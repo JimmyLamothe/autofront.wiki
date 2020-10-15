@@ -11,7 +11,7 @@ autofront.create_route(my_function)
 autofront.run()
 ```
 * Create a new Python script.
-* Import Autofront and your functions.
+* Import autofront and your functions.
 * Create routes to your functions.
 * Start the server.
 
