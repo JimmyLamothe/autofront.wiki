@@ -11,7 +11,7 @@ There are five differents test scripts used for autofront.
 * [Default inititalization](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#default-test)
 * [Detect functionality](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#detect-tests)
 
-Running the test suite can be a great introduction to autofront's possibilities. You can also have a look at the custom static and template tests to discover the syntax. The other two scripts are mostly used for code-testing during development. Anyone wanting to contribute to autofront's development should run all five test scripts to ensure their proposed changes don't break anything.
+Running the test suite can be a great introduction to autofront's possibilities. It also lets you know if autofront is working properly on your system. Since it's still in early alpha, this is not guaranteed. You can also have a look at the custom static and template tests to discover the syntax. The other two scripts are mostly used for code-testing during development. Anyone wanting to contribute to autofront's development should run all five test scripts to ensure their proposed changes don't break anything.
 
 # Test suite
 ```autotest.py``` is the main test suite for autofront. It's also a good reference for the syntax used in different routes. If you're having trouble creating a route, the first step should probably be to find a similar route in autotest and make sure it works on your system. If it does, check to make sure you've followed the same syntax in creating your route.
