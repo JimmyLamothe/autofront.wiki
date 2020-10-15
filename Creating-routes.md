@@ -172,7 +172,7 @@ To create a route with type indications:
 autofront.create_route(my_typed_function, live=True, typed=True)
 ```
 
-Type indications are very much in alpha and the code might be more prone to bugs. It's anticipated to be a niche feature (functions requiring live user input typically receive strings which they interpret themselves), but more development resources will be devoted to this feature if it proves popular
+Type indications haven't been extensively tested and the code might be more prone to bugs.
 
 ## Input functions and scripts
 
