@@ -31,7 +31,7 @@ This is equivalent to typing the following in your terminal or shell:
 ```
 python path_to/my_script.py
 ```
-The script will be executed using the Subprocess module.
+The script will be executed using the subprocess module.
 
 Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, you can try adding the script kwarg to create_route:
 ```python
