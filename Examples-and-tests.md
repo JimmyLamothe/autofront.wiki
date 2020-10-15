@@ -323,8 +323,15 @@ ZeroDivisionError: division by zero
 ```
 Script execution exceptions should also be displayed in the browser.
 
-# Custom CSS and HTML tests
+# Custom CSS and Template tests
 
+## Custom CSS test
+
+```statictest.py``` is used to make sure custom static folders are loaded properly.
+
+### Expected output:
+
+This should simply load the standard test suite. Text should be in red.
 
 # Detect tests
 
