@@ -150,7 +150,7 @@ This test checks if input functions work properly. It's basically identical to t
 ```
 autofront.create_route('background_script.py', join=False)
 ```
-The join=False keyword argument tells autofront not to wait for the script to finish execution before returning to the main page. This can also be used with functions that need to run in the background.
+The join=False keyword argument tells autofront not to wait for the script to finish execution before returning to the main page. The same syntax works for functions.
 
 ### Required action:
 Before running this test, make sure to delete ```logger.txt``` in the tests folder.
