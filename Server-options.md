@@ -50,7 +50,7 @@ NOTE: When modifying CSS, many browsers keep the original CSS file in cache and 
 
 ## Timeout and worker limit options
 
-Autofront uses the multiprocessing module to run functions and scripts in child processes called workers. For safety reasons, functions and scripts are stopped automatically if they time out or too many processes are running at once. By default, functions time out after 10 seconds and there is a limit of 20 active workers. If these values are too low (for example, if you have a function with a long running time or need to run many background processes) or too high (perhaps the server slows down and becomes unresponsive), you can change them in the server options:
+Autofront uses the multiprocessing module to run functions and scripts in child processes called workers. For safety reasons, functions and scripts are stopped automatically if they time out or too many processes are running at once. By default, functions time out after 60 seconds and there is a limit of 20 active workers. If these values are too low (for example, if you have a function with a long running time or need to run many background processes) or too high (perhaps the server slows down and becomes unresponsive), you can change them in the server options:
 
 ```python
 autofront.initialize(timeout=5, worker_limit=10)
