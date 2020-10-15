@@ -325,7 +325,7 @@ Script execution exceptions should also be displayed in the browser.
 
 # Detect tests
 
-```detect_test.py``` points to two routes to ensure functions and scripts are detected properly.
+```detect_test.py``` tests two routes to ensure functions and scripts are detected properly.
 
 ## Function detection
 
