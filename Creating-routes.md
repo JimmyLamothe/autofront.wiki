@@ -140,6 +140,8 @@ autofront.create_route('path_to/my_script_args.py', 'fixed_arg', live=True)
 ```
 When entering live command-line arguments, the standard syntax is to separate them with spaces, just as you would on the command line. Separating them with commas is also supported to simplify things for the user.
 
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%206.png" width="500">
+
 ## Type indications
 
 If you need to specify the type of the arguments you input at runtime, it's possible to do so using type indications. Every argument must be immediately preceded by the type and a colon. Keys and values in dicts must be separated by a colon with spaces around it.
