@@ -8,7 +8,8 @@ The most basic syntax creates a route to a function with no arguments:
 autofront.create_route(my_function)
 ```
 
-This is what you'll see in the browser once you start the server: <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%201%20Pre%20Cropped.png" width="500">
+This is what you'll see in the browser once you start the server:
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%201%20Pre%20Cropped.png" width="500">
 
 Clicking on the link is equivalent to running the following python code:
 
@@ -17,7 +18,6 @@ my_function()
 ```
 
 Any print calls will be displayed in the browser. Any return value will also be displayed in string form.
-
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%201%20Post%20Cropped.png" width="500">
 
 ## Scripts
