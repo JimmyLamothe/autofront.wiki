@@ -20,7 +20,7 @@ my_function()
 
 Any print calls will be displayed in the browser. Any return value will also be displayed in string form.
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Post.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%201%20Post%20Cropped.png" width="500">
 
 ## Scripts
 
@@ -47,7 +47,7 @@ You can change the displayed name of your function or script using the title kwa
 ```python
 autofront.create_route('path_to/my_script.py', title='My script')
 ```
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%205.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%205%20Cropped.png" width="500">
 
 
 ## Fixed arguments
@@ -82,15 +82,15 @@ autofront.create_route(my_live_function, live=True)
 
 This will let you input your arguments in the browser.
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Pre%20Cropped.png" width="500">
 
 Input them just as you would in python, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled%20Cropped.png" width="500">
 
 The function will be run with the arguments you input at runtime. This could be the result:
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Post.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Post%20Cropped.png" width="500">
 
 ## Mixed arguments
 
@@ -110,15 +110,15 @@ autofront.create_route(my_mixed_function, foo, kwarg1='foobar')
 
 This will be the output in the browser:
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Pre.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Pre%20Cropped.png" width="500">
 
 The fixed args will be displayed before the live arg entry box. The fixed kwargs will be taken into account even though they are not displayed. You can overwrite them with your live kwargs if needed.
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Filled.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Filled%20Cropped.png" width="500">
 
 The function will be run with the fixed and live arguments combined.
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Post.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%203%20Post%20Cropped.png" width="500">
 
 ## Script arguments
 
@@ -183,7 +183,7 @@ autofront.create_route('path_to/my_input_script.py')
 
 The builtin input function is replaced by a version that gets user input in the browser:
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%204.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%204%20Cropped.png" width="500">
 
 Once the user types in the input, the function or script resolves normally.
 
