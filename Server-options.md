@@ -38,7 +38,7 @@ folder called 'CSS' in a folder called 'static' in your main project. This shoul
 ```
 my_project/static/CSS/main.css
 ```
-Use the static_folder kwarg to point to your 'static' path when initializing the server:
+Use the static_folder keyword argument to point to your 'static' path when initializing the server:
 
 ```python
 autofront.initialize(static_folder='my_project/static')
