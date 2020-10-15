@@ -6,10 +6,10 @@ While autofront attempts to accomodate a wide range of needs, a typical user wan
 
 There are five differents test scripts used for autofront.
 * [Test suite](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#test-suite)
-* Custom static folder
-* Custom templates folder
-* Default inititalization
-* Detect functionality
+* [Custom static folder](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#custom-css-test)
+* [Custom templates folder](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#custom-template-test)
+* [Default inititalization](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#default-test)
+* [Detect functionality](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#detect-tests)
 
 Running the test suite can be a great introduction to autofront's possibilities. You can also have a look at the custom static and template tests to discover the syntax. The other two scripts are mostly used for code-testing during development. Anyone wanting to contribute to autofront's development should run all five test scripts to ensure their proposed changes don't break anything.
 
