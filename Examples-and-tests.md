@@ -333,6 +333,14 @@ Script execution exceptions should also be displayed in the browser.
 
 This should simply load the standard test suite. Text should be in red.
 
+## Custom Template test
+
+```templatetest.py``` is used to make sure custom template files are loaded properly.
+
+### Expected output:
+
+This should simply add ```Template Test``` at the top of the page, before the standard test suite.
+
 # Detect tests
 
 ```detect_test.py``` tests two routes to ensure functions and scripts are detected properly.
