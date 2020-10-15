@@ -84,7 +84,7 @@ This will let you input your arguments in the browser.
 
 Input them just as you would in python, separated by commas. They will be interpreted as strings. If you need other basic types, see the type indication section below. 
 
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki/Example%202%20Filled%20Cropped.png" width="500">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%202%20Filled%20Cropped.png" width="500">
 
 The function will be run with the arguments you input at runtime. This could be the result:
 
