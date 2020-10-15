@@ -6,7 +6,7 @@ NOTE: This must be done before creating any routes, otherwise all your routes wi
 
 ## Top display
 
-By default, autofront displays print calls and return values after all route commands. You can change this so the display is at the top of your page:
+By default, autofront displays print calls and return values at the bottom of the page, after your routes. You can change this so the display is at the top of your page:
 
 ```python
 autofront.initialize(top=True)
