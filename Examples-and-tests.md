@@ -19,7 +19,7 @@ autofront.create_route(foo)
 bar
 ```
 
-This is the basic syntax used to execute a function that requires no arguments at all. Both functions use print calls and return nothing.
+This is the basic syntax used to execute a function that requires no arguments at all. It uses a print call and returns nothing.
 
 ## Basic route to function with fixed arguments
 ```
