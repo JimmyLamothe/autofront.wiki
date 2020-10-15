@@ -45,7 +45,7 @@ You can change the displayed name of your function or script using the title kwa
 ```python
 autofront.create_route('path_to/my_script.py', title='My script')
 ```
-<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%205%20Cropped.png" width="300">
+<img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%205%20Cropped.png" width="400">
 
 
 ## Fixed arguments
