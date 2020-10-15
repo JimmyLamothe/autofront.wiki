@@ -138,6 +138,7 @@ For a mix of fixed and live arguments:
 ```
 autofront.create_route('path_to/my_script_args.py', 'fixed_arg', live=True)
 ```
+When entering live command-line arguments, the standard syntax is to separate them with spaces, just as you would on the command line. Separating them with commas is also supported to simplify things for the user.
 
 ## Type indications
 
