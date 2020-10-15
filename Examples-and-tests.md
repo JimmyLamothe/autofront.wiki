@@ -5,7 +5,7 @@ While autofront attempts to accomodate a wide range of needs, a typical user wan
 ```autofront.create_route(my_function)```
 
 There are five differents test scripts used for autofront.
-* Test suite
+* [Test suite](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#test-suite)
 * Custom static folder
 * Custom templates folder
 * Default inititalization
