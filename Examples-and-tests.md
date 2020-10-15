@@ -77,7 +77,7 @@ autofront.create_route('simple_script_args.py', link='forgotargs',
 It works!
 But you forgot the args
 ```
-This points to the same script as the previous route. Routes pointing to the same script or function must be differentiated using the 'link' and 'title' keyword argument. 'link' will specify the unique url created bt the flask server, and 'title' will be the text used to identify the function in the browser.
+This points to the same script as the previous route. Routes pointing to the same script or function must be differentiated using the 'title' keyword argument. This will be the text used to identify the function in the browser. The 'link' keyword argument is optional and lets you specify a specific url to point to. By default, this is identical to 'title' and there is typically no reason to change it.
 
 ## Route to test proper import behavior
 ```
