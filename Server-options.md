@@ -24,7 +24,7 @@ autofront.initialize(print_exceptions=False)
 
 Users knowlegeable in HTML can customize autofront's basic template. Download ```functions.html``` from the Github repository and edit it to fit your needs. Consult Flask's [template documentation](https://flask.palletsprojects.com/en/1.1.x/tutorial/templates/) for more information. Custom templates must be named ```functions.html``` and should be placed in a ```templates``` directory inside your main project directory.
 
-To activate a custom template, use the template_folder kwarg:
+To activate a custom template, use the template_folder keyword argument to specify the path to your template directory:
 
 ```python
 autofront.initialize(template_folder='my_project/template') 
