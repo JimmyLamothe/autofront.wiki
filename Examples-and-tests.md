@@ -243,7 +243,7 @@ Any number of words separated by spaces. Ex: ```arg1 arg2```
 ```
 Runtime arguments: [local script filepath, 'arg1', ' arg2']
 ```
-Note that the syntax for scripts uses the standard command-line interface with arguments separated by spaces instead of commas. To keep things simple for the user, separating arguments with commas will also work.
+Note that the syntax for scripts uses the standard command-line convention with arguments separated by spaces instead of commas. To keep things simple for the user, separating arguments with commas will also work.
 
 ## Route using live positional arguments with type indications
 ```
