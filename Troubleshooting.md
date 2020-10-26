@@ -11,5 +11,6 @@ You can clear all local files from a python shell with the following code:
 import autofront
 autofront.utilities.clear_local_files()
 ```
+You should not add the clear_local_file command to your own autofront script, because it will be called by all child processes and will cause bugs. Only run it from a python shell when you encounter this problem.
 
 Future versions of autofront should change the main process detection to use a format that can't exist past program runtime instead of a file.
