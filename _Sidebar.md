@@ -11,3 +11,5 @@
 [Troubleshooting](https://github.com/JimmyLamothe/autofront/wiki/Troubleshooting)
 
 [Contributing](https://github.com/JimmyLamothe/autofront/wiki/Contributing)
+
+[Planned Features](https://github.com/JimmyLamothe/autofront/wiki/Planned-Features)
