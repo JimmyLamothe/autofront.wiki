@@ -1,6 +1,6 @@
 # Routes
 
-A route simply creates a connection between a web link and your function or script. When you click on the link, your function or script will run. You can create different kinds of routes depending on your needs, as explained below. 
+A route creates a connection between a web link and your function or script. When you click on the link, your function or script will run. You can create different kinds of routes depending on your needs, as explained below. 
 
 ## Functions
 
