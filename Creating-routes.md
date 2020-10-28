@@ -1,5 +1,7 @@
 # Routes
 
+A route simply creates a connection between a link on the autofront web page and your function or script. You can create different kinds of routes depending on your needs.
+
 ## Functions
 
 The most basic syntax creates a route to a function with no arguments:
