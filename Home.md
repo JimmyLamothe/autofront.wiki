@@ -11,3 +11,5 @@ Autofront is an automatic front-end for Python programs. In theory, any function
 [Examples and tests](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests)
 
 [Troubleshooting](https://github.com/JimmyLamothe/autofront/wiki/Troubleshooting)
+
+[Contributing](https://github.com/JimmyLamothe/autofront/wiki/Contributing)
