@@ -1,6 +1,6 @@
 # Routes
 
-A route simply creates a connection between a link on the autofront web page and your function or script. You can create different kinds of routes depending on your needs.
+A route simply creates a connection between a web link and your function or script. You can create different kinds of routes depending on your needs, as explained below. When you click on the link, your function or script will run.
 
 ## Functions
 
