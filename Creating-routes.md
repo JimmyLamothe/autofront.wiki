@@ -198,12 +198,13 @@ The builtin input function is replaced by a version that gets user input in the 
 
 Once the user types in the input, the function or script resolves normally.
 
-Autofront detects functions and scripts with input calls automatically. If detection fails, use the input_call kwarg:
+## Functions and scripts without input calls
+
+The default program flow is designed to accept possible input calls. If you are 100% sure your function or script will not use input calls, you can speed up execution by specifying the join kwarg. Set it to True if you want to let it finish executing before returning to the main page, or to False if you need it to keep running in the background, as explained below. For example:
 
 ```python
-autofront.create_route(my_input_function, input_call=True)
+autofront.create_route(my_function, join=True)
 ```
-
 
 ## Background functions and scripts
 
