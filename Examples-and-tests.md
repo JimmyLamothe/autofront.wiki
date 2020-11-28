@@ -342,6 +342,8 @@ Script execution exceptions should also be displayed in the browser.
 
 This should simply load the standard test suite. Text should be in red.
 
+NOTE: Because browsers cache CSS files, the text might appear not to have changed. Either clear the cache or use a different browser for this test.
+
 ## Custom Template test
 
 ```templatetest.py``` is used to make sure custom template files are loaded properly.
