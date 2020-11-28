@@ -35,7 +35,7 @@ python my_script.py
 ```
 The script will be executed using the subprocess module.
 
-You can specify a complete filepath if your script can run properly when executed from outside its directory.
+The script should typically be in the same directory as the autofront script you are writing, but you can specify a complete filepath if it can run properly when executed from outside its directory.
 
 ```python
 autofront.create_route('path/to/my_script.py')
