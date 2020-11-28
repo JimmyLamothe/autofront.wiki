@@ -55,6 +55,8 @@ autofront.create_route('path_to/my_script.py', title='My script')
 ```
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%205%20Cropped.png" width="400">
 
+If you are creating two routes pointing to the same function, you have to give them different names with the title kwarg.
+
 
 ## Fixed arguments
 
