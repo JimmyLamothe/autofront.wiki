@@ -24,20 +24,26 @@ Any print calls will be displayed in the browser. Any return value will also be 
 
 ## Scripts
 
-You can create a route to a script using its filepath:
+You can create a route to a script using its filename:
 
 ```python
-autofront.create_route('path_to/my_script.py')
+autofront.create_route('my_script.py')
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
-python path_to/my_script.py
+python my_script.py
 ```
 The script will be executed using the subprocess module.
 
+You can specify a complete filepath if your script can run properly when executed from outside its directory.
+
+```python
+autofront.create_route('path/to/my_script.py')
+```
+
 Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, try adding the script kwarg to create_route:
 ```python
-autofront.create_route('path_to/my_script.py', script=True)
+autofront.create_route('my_script.py', script=True)
 ```
 
 ## Titles
