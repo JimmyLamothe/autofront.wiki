@@ -208,7 +208,7 @@ autofront.create_route(my_function, join=True)
 
 ## Background functions and scripts
 
-By default, autofront waits for a function or script to finish. But if your route is meant to keep running in the background, use the join kwarg:
+By default, autofront waits for a function or script to finish. But if your route is meant to keep running in the background, set the join kwarg to False:
 
 ```python
 autofront.create_route(my_background_function, join=False)
