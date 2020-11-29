@@ -16,12 +16,14 @@ Running the test suite can be a great introduction to autofront's possibilities.
 # Test suite
 ```autotest.py``` is the main test suite for autofront. It's also a good reference for the syntax used in different routes. If you're having trouble creating a route, the first step should probably be to find a similar route in autotest and make sure it works on your system. If it does, check to make sure you've followed the same syntax in creating your route.
 
-If you're having problems running routes in general, the first step should be to make sure ```autotest.py``` runs correctly on your system. Here is the required input (if any) and the expected output for each route created by the test suite.
+If you're having problems running routes in general, the first step should be to make sure ```autotest.py``` runs correctly on your system. Here is the code, required input (if any) and the expected output for each route created by the test suite.
+
+NOTE: Most routes specify join=True for faster execution. This is only possible for routes that do not use input calls, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#functions-and-scripts-without-input-calls). This is optional and beginners can simply ignore the join keyword argument.
 
 ## Basic route to function
 
 ```
-autofront.create_route(foo)
+autofront.create_route(foo, join=True)
 ```
 ### Expected output
 ```
@@ -32,7 +34,7 @@ This is the basic syntax used to execute a function that requires no arguments a
 
 ## Basic route to function with fixed arguments
 ```
-autofront.create_route(foo_args, 'arg1', 'arg2', kwarg1='Surprise!', kwarg2='Aha!')
+autofront.create_route(foo_args, 'arg1', 'arg2', kwarg1='Surprise!', kwarg2='Aha!', join=True)
 ```
 ### Expected output:
 ```
@@ -42,7 +44,7 @@ Use this syntax to run a function using the same arguments each time. Start with
 
 ## Return value test
 ```
-autofront.create_route(return_value)
+autofront.create_route(return_value, join=True)
 ```
 ### Expected output:
 ```
@@ -52,7 +54,7 @@ This also follows the basic syntax, but the output comes from the return value i
 
 ## Basic route to script
 ```
-autofront.create_route('simple_script.py')
+autofront.create_route('simple_script.py', join=True)
 ```
 ### Expected output:
 ```
@@ -64,7 +66,7 @@ This is the basic syntax used to run a script with no command line arguments. It
 
 ## Basic route to script with fixed arguments
 ```
-autofront.create_route('simple_script_args.py', 'foo', 'bar', 'foobar')
+autofront.create_route('simple_script_args.py', 'foo', 'bar', 'foobar', join=True)
 ```
 ### Expected output:
 ```
@@ -78,7 +80,7 @@ Use this syntax to run a script with the same fixed command-line arguments every
 
 ## Title syntax for duplicate functions and scripts
 ```
-autofront.create_route('simple_script_args.py', link='forgotargs',
+autofront.create_route('simple_script_args.py', link='forgotargs', join=True,
 		       title='simple_script_args.py without args')
 ```
 ### Expected output:
@@ -90,7 +92,7 @@ This points to the same script as the previous route. Routes pointing to the sam
 
 ## Route to test proper import behavior
 ```
-autofront.create_route('import_script.py')
+autofront.create_route('import_script.py', join=True)
 ```
 ### Expected output:
 ```
