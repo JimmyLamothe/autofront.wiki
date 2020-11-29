@@ -8,7 +8,7 @@ This is normally a multiprocessing issue. All autofront's main functions (initia
 ## Solution 1:
 Make sure only one instance of autofront is running. You can shut down the server you want to close using Ctrl-C.
 
-## Solution2:
+## Solution 2:
 You can clear all local files from a python shell with the following code:
 ```
 import autofront
