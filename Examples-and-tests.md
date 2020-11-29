@@ -171,7 +171,7 @@ After 3 seconds, the script should write ```Time elapsed``` to a file called ```
 
 ## Route to script that times out before completion
 ```
-autofront.create_route('background_script.py', title='timeout test', timeout=2)
+autofront.create_route('background_script.py', join=True, title='timeout test', timeout=2)
 ```
 ### Expected output:
 ```
@@ -183,7 +183,7 @@ This uses the same script, but uses a timeout value lower than the script takes 
 
 ## Route requiring live positional arguments
 ```
-autofront.create_route(positional, live=True)
+autofront.create_route(positional, live=True, join=True)
 ```
 ### Required input:
 Type the following in the input box: ```foo, bar```
@@ -196,7 +196,7 @@ Tests live positional arguments. All arguments are interpreted as strings unless
 
 ## Route requiring live keyword arguments
 ```
-autofront.create_route(keywords, live=True)
+autofront.create_route(keywords, live=True, join=True)
 ```
 ### Required input:
 ```kwarg1=foo, kwarg2=bar```
@@ -209,7 +209,7 @@ Tests live keyword arguments. Ignores spaces around the equal sign if any.
 
 ## Route with live positional and keyword arguments
 ```
-autofront.create_route(combined, live=True)
+autofront.create_route(combined, live=True, join=True)
 ```
 ### Required input:
 ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
@@ -220,7 +220,7 @@ Combined: barfoo foobar bar foo
 ```
 ## Route with a mix of fixed and live arguments
 ```
-autofront.create_route(mixed_args, 'fixed1', 'fixed2', live=True)
+autofront.create_route(mixed_args, 'fixed1', 'fixed2', live=True, join=True)
 ```
 ### Required input:
 ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
@@ -233,7 +233,7 @@ This syntax is for functions that combine built-in positional arguments with liv
 
 ## Route with live arguments and a return value
 ```
-autofront.create_route(return_value_args, live=True)
+autofront.create_route(return_value_args, live=True, join=True)
 ```
 ### Required input:
 ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
@@ -245,7 +245,7 @@ Return value: ['foo', ' bar', 'foobar', 'barfoo']
 
 ## Route to script with live command-line arguments
 ```
-autofront.create_route('simple_script_live.py', live=True)
+autofront.create_route('simple_script_live.py', live=True, join=True)
 ```
 ### Required input:
 Any number of words separated by spaces. Ex: ```arg1 arg2```
@@ -258,7 +258,7 @@ Note that the syntax for scripts uses the standard command-line syntax with argu
 
 ## Route using live positional arguments with type indications
 ```
-autofront.create_route(types, live=True, typed=True)
+autofront.create_route(types, live=True, typed=True, join=True)
 ```
 ### Required input:
 ```
@@ -275,7 +275,7 @@ Go [here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#type-in
 
 ## Route using a mix of live keyword and positional arguments with type indications
 ```
-autofront.create_route(types_kwarg, live=True, typed=True)
+autofront.create_route(types_kwarg, live=True, typed=True, join=True)
 ```
 ### Required input:
 ```
@@ -295,7 +295,7 @@ Value: False <class 'bool'>
 
 ## Route with typed arguments and a return value
 ```
-autofront.create_route(return_value_types_args, live=True, typed=True)
+autofront.create_route(return_value_types_args, live=True, typed=True, join=True)
 ```
 ### Required input:
 ```
