@@ -18,7 +18,7 @@ Running the test suite can be a great introduction to autofront's possibilities.
 
 If you're having problems running routes in general, the first step should be to make sure ```autotest.py``` runs correctly on your system. Here is the code, required input (if any) and the expected output for each route created by the test suite.
 
-NOTE: Most routes specify join=True for faster execution. This is only possible for routes that do not use input calls, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#functions-and-scripts-without-input-calls). This is optional and beginners can simply ignore the join keyword argument.
+NOTE: Most routes specify ```join=True``` for faster execution. This is only possible for routes that do not use input calls, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#functions-and-scripts-without-input-calls). This is optional and beginners can simply ignore the join keyword argument.
 
 ## Basic route to function
 
