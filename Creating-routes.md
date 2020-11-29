@@ -216,7 +216,7 @@ autofront.create_route('path_to/my_background_script.py', join=False)
 ```
 Autofront uses the multiprocessing module to execute functions and scripts. The join kwarg tells the parent process to wait until the child process has terminated before continuing. By setting it to False, the child process keeps running in the background while you can run other routes normally.
 
-NOTE: If your function or script uses input calls, you cannot leave it running in the background, as specifying the join kwarg bypasses the usual program flow which checks for user input. Doing so will make your function time out as it waits for input that will never come.
+WARNING: If your function or script uses input calls, you cannot leave it running in the background, as specifying the join kwarg bypasses the usual program flow which checks for user input. Doing so will make your function time out as it waits for input that will never come.
 
 ## Timeout value
 
