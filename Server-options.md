@@ -24,10 +24,10 @@ autofront.initialize(print_exceptions=False)
 
 Users knowlegeable in HTML can customize autofront's basic template. Download ```functions.html``` from the Github repository and edit it to fit your needs. Consult Flask's [template documentation](https://flask.palletsprojects.com/en/1.1.x/tutorial/templates/) for more information. Custom templates must be named ```functions.html``` and should be placed in a ```templates``` directory inside your main project directory.
 
-To activate a custom template, use the template_folder keyword argument to specify the path to your template directory:
+To activate a custom template, use the template_folder keyword argument to specify the full absolute path to your templates directory:
 
 ```python
-autofront.initialize(template_folder='my_project/template') 
+autofront.initialize(template_folder='/full/path/to/templates') 
 ```
 
 ## Custom CSS and Javascript
@@ -41,12 +41,14 @@ my_project/static/CSS/main.css
 Use the static_folder keyword argument to point to your 'static' path when initializing the server:
 
 ```python
-autofront.initialize(static_folder='my_project/static')
+autofront.initialize(static_folder='/full/path/to/static')
 ```
+
+NOTE: Presently, simply giving the relative path works for static, but not for templates. In future versions this should eventually work for both.
 
 You can also create other CSS and Javascript files and point to them in a custom HTML template. This is explained in the [Flask docs](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and is left to experienced developers to figure out for themselves. All files must be in the static folder and be linked in the custom ```functions.html``` file. You will also need to link to them in a custom ```browser_input.html``` file if you use input calls. If you simply modify the ```main.css``` file, the changes will update automatically.
 
-NOTE: When modifying CSS, many browsers keep the original CSS file in cache and won't display your changes. You might have to clear your browser cache to see changes.
+NOTE: When modifying CSS, many browsers keep the original CSS file in cache and won't display your changes. You might have to clear your browser cache to see changes, or use a different browser.
 
 ## Timeout and worker limit options
 
