@@ -179,7 +179,7 @@ background_script.py timed out before completion.
 You can change the timeout value with a kwarg:
 autofront.create_route(my_function, timeout=value_in_seconds)
 ```
-This uses the same script, but uses a timeout value lower than the script takes to complete ```(timeout=2)``` and waits for it to complete (no ```join=False``` kwarg).
+This uses the same script, but uses a timeout value lower than the script takes to complete ```(timeout=2)``` and waits for it to complete (```join=True```). It would still wait for completion without the join kwarg, as long as it's not set to False.
 
 ## Route requiring live positional arguments
 ```
