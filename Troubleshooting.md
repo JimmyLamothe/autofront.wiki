@@ -9,7 +9,7 @@ This is normally a multiprocessing issue. All autofront's main functions (initia
 Make sure only one instance of autofront is running. You can shut down the server you want to close using Ctrl-C.
 
 ## Solution 2:
-Try clearing all local files from a python shell with the following code:
+Try clearing all local files (including ```main_process_pid.txt```) from a python shell with the following code:
 ```
 import autofront
 autofront.utilities.clear_local_files()
