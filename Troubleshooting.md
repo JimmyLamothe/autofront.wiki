@@ -29,3 +29,12 @@ Specify the full path to the custom templates folder when initializing. You can 
 ```python
 autofront.initialize(my_function, template_folder='/Users/JoeSchmo/Programming/project/templates')
 ```
+
+# Problem:
+The function doesn't run properly
+
+## Diagnostic:
+This could be caused by a number of issues and it's possible your function is not compatible with this version of autofront. It's still worth making sure you've used the proper keyword arguments when creating your route.
+
+## Solution:
+Try to the find the most similar function to your in the [Examples and tests](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests) section. Make sure you've used the same syntax and kwargs when creating your own route.
