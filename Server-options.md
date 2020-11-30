@@ -1,8 +1,8 @@
 # Server initialization
 
-You can change server options by initializing autofront before creating your routes with ```autofront.initialize```.
+You can change server options by initializing autofront before adding your routes with ```autofront.initialize```.
 
-NOTE: This must be done before creating any routes, otherwise all your routes will be cleared from memory. Creating your first route automatically runs ```autofront.initialize``` with default options if you have not done it manually.
+NOTE: This must be done before adding any routes, otherwise an exception will be raised. Adding your first route automatically runs ```autofront.initialize``` with default options if you have not done it manually.
 
 ## Top display
 
