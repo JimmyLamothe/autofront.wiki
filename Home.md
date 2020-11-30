@@ -4,7 +4,7 @@ Autofront is an automatic web interface for Python programs. In theory, any func
 
 [Getting started](https://github.com/JimmyLamothe/autofront/wiki/Getting-started)
 
-[Creating routes](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes)
+[Adding routes](https://github.com/JimmyLamothe/autofront/wiki/Adding-routes)
 
 [Server options](https://github.com/JimmyLamothe/autofront/wiki/Server-options)
 
