@@ -6,13 +6,13 @@ Basic usage is simple:
 import autofront
 from my_module import my_function
 
-autofront.create_route(my_function)
+autofront.add(my_function)
 
 autofront.run()
 ```
 * Create a new Python script.
 * Import autofront and your functions.
-* Create routes to your functions.
+* Add routes to your functions.
 * Start the server.
 
 A Flask server will launch at ```0.0.0.0:5000``` (or ```localhost:5000```). Access it from any browser on the same computer. You'll find a page with the name of your function and a "Go" button. Click it to run your function.
@@ -23,6 +23,6 @@ If autofront fails to detect your local IP, you can easily google the correct me
 
 You can now run your functions and scripts from any browser connected to your local network.
 
-You can speed up most functions by setting the ```join``` keyword argument, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#functions-and-scripts-without-input-calls).
+You can speed up most functions by setting the ```join``` keyword argument, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Adding-routes#functions-and-scripts-without-input-calls).
 
-See [Adding routes](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes) for more detailed information on adding routes to functions and scripts.
+See [Adding routes](https://github.com/JimmyLamothe/autofront/wiki/Adding-routes) for more detailed information on adding routes to functions and scripts.
