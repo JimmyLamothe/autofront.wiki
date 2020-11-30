@@ -14,11 +14,11 @@ There are five differents test scripts used for autofront.
 Running the test suite can be a great introduction to autofront's possibilities. It also lets you know if autofront is working properly on your system. Since it's still in early alpha, this is not guaranteed. You can also have a look at the custom static and template tests to discover the syntax. The other two scripts are mostly used for code-testing during development. Anyone wanting to contribute to autofront's development should run all five test scripts to ensure their proposed changes don't break anything.
 
 # Test suite
-```autotest.py``` is the main test suite for autofront. It's also a good reference for the syntax used in different routes. If you're having trouble creating a route, the first step should probably be to find a similar route in autotest and make sure it works on your system. If it does, check to make sure you've followed the same syntax in creating your route.
+```autotest.py``` is the main test suite for autofront. It's also a good reference for the syntax used in different routes. If you're having trouble adding a route, the first step should probably be to find a similar route in autotest and make sure it works on your system. If it does, check to make sure you've followed the same syntax when adding your route.
 
-If you're having problems running routes in general, the first step should be to make sure ```autotest.py``` runs correctly on your system. Here is the code, required input (if any) and the expected output for each route created by the test suite.
+If you're having problems running routes in general, the first step should be to make sure ```autotest.py``` runs correctly on your system. Here is the code, required input (if any) and the expected output for each route in the test suite.
 
-NOTE: Most routes specify ```join=True``` for faster execution. This is only possible for routes that do not use input calls, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#functions-and-scripts-without-input-calls). This is optional and beginners can simply ignore the join keyword argument.
+NOTE: Most routes specify ```join=True``` for faster execution. This is only possible for routes that do not use input calls, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Adding-routes#functions-and-scripts-without-input-calls). This is optional and beginners can simply ignore the join keyword argument.
 
 ## Basic route to function
 
@@ -271,7 +271,7 @@ True <class 'bool'>
 [3, '4'] <class 'list'>
 {'foo': (3.4, 4)} <class 'dict'>
 ```
-Go [here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#type-indications) to read more about the type indication syntax.
+Go [here](https://github.com/JimmyLamothe/autofront/wiki/Adding-routes#type-indications) to read more about the type indication syntax.
 
 ## Route using a mix of live keyword and positional arguments with type indications
 ```
