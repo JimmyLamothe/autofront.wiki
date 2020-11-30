@@ -4,10 +4,10 @@ A route creates a connection between a web link and your function or script. Whe
 
 ## Functions
 
-The most basic syntax creates a route to a function with no arguments:
+The most basic syntax adds a route to a function with no arguments:
 
 ```python
-autofront.create_route(my_function)
+autofront.add(my_function)
 ```
 
 This is what you'll see in the browser once you start the server:
@@ -24,10 +24,10 @@ Any print calls will be displayed in the browser. Any return value will also be 
 
 ## Scripts
 
-You can create a route to a script using its filename:
+You can add a route to a script using its filename:
 
 ```python
-autofront.create_route('my_script.py')
+autofront.add('my_script.py')
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
@@ -38,12 +38,12 @@ The script will be executed using the subprocess module.
 The script should typically be in the same directory as the autofront script you are writing, but you can specify a complete filepath if it can run properly when executed from outside its directory.
 
 ```python
-autofront.create_route('path/to/my_script.py')
+autofront.add('path/to/my_script.py')
 ```
 
-Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, try adding the script kwarg to create_route:
+Autofront should automatically detect that a filepath is pointing to a script. If detection fails for any reason, try adding the script kwarg to autofront.add:
 ```python
-autofront.create_route('my_script.py', script=True)
+autofront.add('my_script.py', script=True)
 ```
 
 ## Titles
@@ -51,7 +51,7 @@ autofront.create_route('my_script.py', script=True)
 You can change the displayed name of your function or script using the title kwarg:
 
 ```python
-autofront.create_route('path_to/my_script.py', title='My script')
+autofront.add('path_to/my_script.py', title='My script')
 ```
 <img src="https://github.com/JimmyLamothe/autofront/blob/master/wiki_images/Example%205%20Cropped.png" width="400">
 
@@ -60,10 +60,10 @@ If you are adding two routes pointing to the same function, you have to give the
 
 ## Fixed arguments
 
-If your function call requires fixed arguments, add them to create_route:
+If your function call requires fixed arguments, add them to autofront.add:
 
 ```python
-autofront.create_route(my_fixed_function, 'foo', 25, kwarg1=True, kwarg2=False)
+autofront.add(my_fixed_function, 'foo', 25, kwarg1=True, kwarg2=False)
 ```
 
 This will execute the following function call:
@@ -72,11 +72,11 @@ This will execute the following function call:
 my_function('foo', 25, kwarg1=True, kwarg2=False)
 ```
 
-If you want to create a route to the same function or script with different arguments, you have to specify a different title for at least one:
+If you want to add a route to the same function or script with different arguments, you have to specify a different title for at least one:
 
 ```python
-autofront.create_route(my_fixed_function, 'foo', title='my_fixed_function(foo)')
-autofront.create_route(my_fixed_function, 'bar', title='my_fixed_function(bar)')
+autofront.add(my_fixed_function, 'foo', title='my_fixed_function(foo)')
+autofront.add(my_fixed_function, 'bar', title='my_fixed_function(bar)')
 ```
 
 
@@ -85,7 +85,7 @@ autofront.create_route(my_fixed_function, 'bar', title='my_fixed_function(bar)')
 If you need to choose arguments at runtime, use the live=True keyword argument.
 
 ```python
-autofront.create_route(my_live_function, live=True)
+autofront.add(my_live_function, live=True)
 ```
 
 This will let you input your arguments in the browser.
@@ -113,7 +113,7 @@ def my_mixed_function(arg1, arg2, kwarg1=None, kwarg2=None):
 You can specify some at route creation and enter the others live:
 
 ```
-autofront.create_route(my_mixed_function, foo, kwarg1='foobar')
+autofront.add(my_mixed_function, foo, kwarg1='foobar')
 ```
 
 This will be the output in the browser:
@@ -134,7 +134,7 @@ If your script requires command line arguments, these can be fixed or input live
 
 For fixed arguments:
 ```
-autofront.create_route('path_to/my_script_args.py', 'fixed_arg')
+autofront.add('path_to/my_script_args.py', 'fixed_arg')
 ```
 This is equivalent to typing the following in your terminal or shell:
 ```
@@ -142,11 +142,11 @@ python path_to/my_script.py fixed_arg
 ```
 For live arguments:
 ```
-autofront.create_route('path_to/my_script_args.py', live=True)
+autofront.add('path_to/my_script_args.py', live=True)
 ```
 For a mix of fixed and live arguments:
 ```
-autofront.create_route('path_to/my_script_args.py', 'fixed_arg', live=True)
+autofront.add('path_to/my_script_args.py', 'fixed_arg', live=True)
 ```
 When entering live command-line arguments, the standard syntax is to separate them with spaces, just as you would on the command line. Separating them with commas is also supported to simplify things for the user.
 
@@ -179,7 +179,7 @@ will be parsed as 'comma, equal=sign'.
 
 To create a route with type indications:
 ```python
-autofront.create_route(my_typed_function, live=True, typed=True)
+autofront.add(my_typed_function, live=True, typed=True)
 ```
 
 Type indications haven't been extensively tested and the code might be more prone to bugs.
@@ -188,8 +188,8 @@ Type indications haven't been extensively tested and the code might be more pron
 
 Functions and scripts using input calls are created normally:
 ```python
-autofront.create_route(my_input_function)
-autofront.create_route('path_to/my_input_script.py')
+autofront.add(my_input_function)
+autofront.add('path_to/my_input_script.py')
 ```
 
 The builtin input function is replaced by a version that gets user input in the browser:
@@ -203,7 +203,7 @@ Once the user types in the input, the function or script resolves normally.
 The default program flow is designed to accept possible input calls. If you are 100% sure your function or script will not use input calls, you can speed up execution by specifying the join kwarg. Set it to True if you want to let it finish executing before returning to the main page, or to False if you need it to keep running in the background, as explained below. For example:
 
 ```python
-autofront.create_route(my_function, join=True)
+autofront.add(my_function, join=True)
 ```
 
 ## Background functions and scripts
@@ -211,8 +211,8 @@ autofront.create_route(my_function, join=True)
 By default, autofront waits for a function or script to finish. But if your route is meant to keep running in the background, set the join kwarg to False:
 
 ```python
-autofront.create_route(my_background_function, join=False)
-autofront.create_route('path_to/my_background_script.py', join=False)
+autofront.add(my_background_function, join=False)
+autofront.add('path_to/my_background_script.py', join=False)
 ```
 Autofront uses the multiprocessing module to execute functions and scripts. The join kwarg tells the parent process to wait until the child process has terminated before continuing. By setting it to False, the child process keeps running in the background while you can run other routes normally.
 
@@ -223,8 +223,8 @@ WARNING: If your function or script uses input calls, you cannot leave it runnin
 If a function or script hangs or you want a background function to stop after a certain number of seconds, use the timeout kwarg:
 
 ```python
-autofront.create_route(my_background_function, join=False, timeout=300)
-autofront.create_route('path_to/my_hanging_script.py', timeout=5)
+autofront.add(my_background_function, join=False, timeout=300)
+autofront.add('path_to/my_hanging_script.py', timeout=5)
 ```
 
 By default, all scripts and functions are set to timeout after 30 seconds. This can be modified for each route with the timeout option or as a default value when initializing the server. See [Server options](https://github.com/JimmyLamothe/autofront/wiki/Server-options) for more information.
