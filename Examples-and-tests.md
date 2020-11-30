@@ -2,7 +2,7 @@ Examples of all the types of routes explained in the [adding routes](https://git
 
 While autofront attempts to accomodate a wide range of needs, a typical user wanting to use it as a remote control and display for a project might only ever need the simplest route:
 
-```autofront.create_route(my_function)```
+```autofront.add(my_function)```
 
 There are five differents test scripts used for autofront.
 * [Test suite](https://github.com/JimmyLamothe/autofront/wiki/Examples-and-tests#test-suite)
@@ -23,7 +23,7 @@ NOTE: Most routes specify ```join=True``` for faster execution. This is only pos
 ## Basic route to function
 
 ```
-autofront.create_route(foo, join=True)
+autofront.add(foo, join=True)
 ```
 ### Expected output
 ```
@@ -34,7 +34,7 @@ This is the basic syntax used to execute a function that requires no arguments a
 
 ## Basic route to function with fixed arguments
 ```
-autofront.create_route(foo_args, 'arg1', 'arg2', kwarg1='Surprise!', kwarg2='Aha!', join=True)
+autofront.add(foo_args, 'arg1', 'arg2', kwarg1='Surprise!', kwarg2='Aha!', join=True)
 ```
 ### Expected output:
 ```
@@ -44,7 +44,7 @@ Use this syntax to run a function using the same arguments each time. Start with
 
 ## Return value test
 ```
-autofront.create_route(return_value, join=True)
+autofront.add(return_value, join=True)
 ```
 ### Expected output:
 ```
@@ -54,7 +54,7 @@ This also follows the basic syntax, but the output comes from the return value i
 
 ## Basic route to script
 ```
-autofront.create_route('simple_script.py', join=True)
+autofront.add('simple_script.py', join=True)
 ```
 ### Expected output:
 ```
@@ -66,7 +66,7 @@ This is the basic syntax used to run a script with no command line arguments. It
 
 ## Basic route to script with fixed arguments
 ```
-autofront.create_route('simple_script_args.py', 'foo', 'bar', 'foobar', join=True)
+autofront.add('simple_script_args.py', 'foo', 'bar', 'foobar', join=True)
 ```
 ### Expected output:
 ```
@@ -80,7 +80,7 @@ Use this syntax to run a script with the same fixed command-line arguments every
 
 ## Title syntax for duplicate functions and scripts
 ```
-autofront.create_route('simple_script_args.py', link='forgotargs', join=True,
+autofront.add('simple_script_args.py', link='forgotargs', join=True,
 		       title='simple_script_args.py without args')
 ```
 ### Expected output:
@@ -92,7 +92,7 @@ This points to the same script as the previous route. Routes pointing to the sam
 
 ## Route to test proper import behavior
 ```
-autofront.create_route('import_script.py', join=True)
+autofront.add('import_script.py', join=True)
 ```
 ### Expected output:
 ```
@@ -104,7 +104,7 @@ The system path should start with the ```autotest.py``` directory, followed by t
 
 ## Route to script with user input
 ```
-autofront.create_route('input_script.py')
+autofront.add('input_script.py')
 ```
 ### Required input:
 Script should ask you twice to input something in the browser. Choose what you want.
@@ -118,7 +118,7 @@ This tests that script input calls function properly. Clicking on this route sho
 
 ## Route to script which doesn't always ask for input
 ```
-autofront.create_route('conditional_input_script.py', live=True)
+autofront.add('conditional_input_script.py', live=True)
 ```
 ### Required input:
 If you enter a single argument in the live argument box on the main page, the script will ask you to play a simple matching game by entering it a second time on the input page.
@@ -140,13 +140,13 @@ Can't play match the args with so many args!
 
 ## Route to cat game
 ```
-autofront.create_route('test_joelle.py')
+autofront.add('test_joelle.py')
 ```
 This is a simple cat game with a hidden ending, written by my niece. I keep it in the test suite out of nostalgia, as it is conceptually similar to the regular input script test. It did catch one bug that had slipped through! Feel free to play it or not as you wish.
 
 ## Route to function with user input
 ```
-autofront.create_route(input_function)
+autofront.add(input_function)
 ```
 ### Required input:
 Enter any two values in the input prompts.
@@ -159,7 +159,7 @@ This test checks if input functions work properly. It's basically identical to t
 
 ## Route to script meant to run in background
 ```
-autofront.create_route('background_script.py', join=False)
+autofront.add('background_script.py', join=False)
 ```
 The join=False keyword argument tells autofront not to wait for the script to finish execution before returning to the main page. The same syntax works for functions.
 
@@ -171,19 +171,19 @@ After 3 seconds, the script should write ```Time elapsed``` to a file called ```
 
 ## Route to script that times out before completion
 ```
-autofront.create_route('background_script.py', join=True, title='timeout test', timeout=2)
+autofront.add('background_script.py', join=True, title='timeout test', timeout=2)
 ```
 ### Expected output:
 ```
 background_script.py timed out before completion.
 You can change the timeout value with a kwarg:
-autofront.create_route(my_function, timeout=value_in_seconds)
+autofront.add(my_function, timeout=value_in_seconds)
 ```
 This uses the same script, but uses a timeout value lower than the script takes to complete ```(timeout=2)``` and waits for it to complete (```join=True```). It would still wait for completion without the join kwarg, as long as it's not set to False.
 
 ## Route requiring live positional arguments
 ```
-autofront.create_route(positional, live=True, join=True)
+autofront.add(positional, live=True, join=True)
 ```
 ### Required input:
 Type the following in the input box: ```foo, bar```
@@ -196,7 +196,7 @@ Tests live positional arguments. All arguments are interpreted as strings unless
 
 ## Route requiring live keyword arguments
 ```
-autofront.create_route(keywords, live=True, join=True)
+autofront.add(keywords, live=True, join=True)
 ```
 ### Required input:
 ```kwarg1=foo, kwarg2=bar```
@@ -209,7 +209,7 @@ Tests live keyword arguments. Ignores spaces around the equal sign if any.
 
 ## Route with live positional and keyword arguments
 ```
-autofront.create_route(combined, live=True, join=True)
+autofront.add(combined, live=True, join=True)
 ```
 ### Required input:
 ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
@@ -220,7 +220,7 @@ Combined: barfoo foobar bar foo
 ```
 ## Route with a mix of fixed and live arguments
 ```
-autofront.create_route(mixed_args, 'fixed1', 'fixed2', live=True, join=True)
+autofront.add(mixed_args, 'fixed1', 'fixed2', live=True, join=True)
 ```
 ### Required input:
 ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
@@ -233,7 +233,7 @@ This syntax is for functions that combine built-in positional arguments with liv
 
 ## Route with live arguments and a return value
 ```
-autofront.create_route(return_value_args, live=True, join=True)
+autofront.add(return_value_args, live=True, join=True)
 ```
 ### Required input:
 ```foo, bar, kwarg1=foobar, kwarg2=barfoo```
@@ -245,7 +245,7 @@ Return value: ['foo', ' bar', 'foobar', 'barfoo']
 
 ## Route to script with live command-line arguments
 ```
-autofront.create_route('simple_script_live.py', live=True, join=True)
+autofront.add('simple_script_live.py', live=True, join=True)
 ```
 ### Required input:
 Any number of words separated by spaces. Ex: ```arg1 arg2```
@@ -258,7 +258,7 @@ Note that the syntax for scripts uses the standard command-line syntax with argu
 
 ## Route using live positional arguments with type indications
 ```
-autofront.create_route(types, live=True, typed=True, join=True)
+autofront.add(types, live=True, typed=True, join=True)
 ```
 ### Required input:
 ```
@@ -275,7 +275,7 @@ Go [here](https://github.com/JimmyLamothe/autofront/wiki/Adding-routes#type-indi
 
 ## Route using a mix of live keyword and positional arguments with type indications
 ```
-autofront.create_route(types_kwarg, live=True, typed=True, join=True)
+autofront.add(types_kwarg, live=True, typed=True, join=True)
 ```
 ### Required input:
 ```
@@ -295,7 +295,7 @@ Value: False <class 'bool'>
 
 ## Route with typed arguments and a return value
 ```
-autofront.create_route(return_value_types_args, live=True, typed=True, join=True)
+autofront.add(return_value_types_args, live=True, typed=True, join=True)
 ```
 ### Required input:
 ```
@@ -308,7 +308,7 @@ Return value: [(3, 'a'), {'kwarg1': 4}]
 
 ## Route to a function that should print an exception
 ```
-autofront.create_route(bugged_function)
+autofront.add(bugged_function)
 ```
 ### Expected output:
 ```
@@ -323,7 +323,7 @@ Note that exceptions raised by autofront itself will be raised as normal and the
 
 ## Route to a script that should print an exception
 ```
-autofront.create_route('bugged_script.py')
+autofront.add('bugged_script.py')
 ```
 ### Expected output:
 ```
@@ -354,23 +354,19 @@ NOTE: Because browsers cache CSS files, the text might appear not to have change
 
 This should simply add ```Template Test``` at the top of the page, before the standard test suite. Output should print at the bottom of the page.
 
-# Default test
-
-```autodefault.py``` is a simple test to make sure that default initialization of the server works without ```autofront.initialize```.
-
 # Detect tests
 
 ```detect_test.py``` tests two routes to ensure functions and scripts are detected properly.
 
 ## Function detection
 
-```autofront.create_route(detect_function)```
+```autofront.add(detect_function)```
 
 ### Expected output
 ``` This is a function ```
 
 ## Script detection
-```autofront.create_route('detect_script.py')```
+```autofront.add('detect_script.py')```
 
 ### Expected output
 ``` This is a script ```
