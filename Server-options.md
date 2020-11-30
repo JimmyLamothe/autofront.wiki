@@ -70,7 +70,7 @@ autofront.initialize(template_folder='my_project/template', static_folder='my_pr
 
 # Server launch
 
-Once Autofront has been initialized and your routes have been created, starting the server is simple:
+Once Autofront has been initialized and your routes have been added, starting the server is simple:
 
 ```python
 autofront.run()
