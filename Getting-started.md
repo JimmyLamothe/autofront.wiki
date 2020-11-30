@@ -25,4 +25,4 @@ You can now run your functions and scripts from any browser connected to your lo
 
 You can speed up most functions by setting the ```join``` keyword argument, as [explained here](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes#functions-and-scripts-without-input-calls).
 
-See [Creating routes](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes) for more detailed information on creating routes to functions and scripts.
+See [Adding routes](https://github.com/JimmyLamothe/autofront/wiki/Creating-routes) for more detailed information on adding routes to functions and scripts.
