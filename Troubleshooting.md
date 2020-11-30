@@ -3,7 +3,7 @@ Since autofront is sill in early alpha, most common errors and solutions aren't 
 # Problem : Autofront exits without doing anything
 
 ## Diagnostic:
-This is normally a multiprocessing issue. All autofront's main functions (initialize, create_route and run) must only run when they are called in the main process. There is a check in each function to return immediately if it detects it is being called from a child process. If this check triggers a false positive when running in the main process, autofront will simply exit with no output or error message. This most often happens if you try to start a second instance of an autofront server without closing the first one, or if the ```main_process_pid.txt``` file in the local autofront directory has not been deleted on program exit.
+This is normally a multiprocessing issue. All autofront's main functions (initialize, add and run) must only run when they are called in the main process. There is a check in each function to return immediately if it detects it is being called from a child process. If this check triggers a false positive when running in the main process, autofront will simply exit with no output or error message. This most often happens if you try to start a second instance of an autofront server without closing the first one, or if the ```main_process_pid.txt``` file in the local autofront directory has not been deleted on program exit.
 
 ## Solution 1:
 Make sure only one instance of autofront is running. You can shut down the server you want to close using Ctrl-C.
